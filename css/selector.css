@@ -77,6 +77,7 @@
 .model--soon { cursor: default; }
 
 .pick-foot { flex: none; text-align: center; padding: 16px var(--gutter) 20px; font-size: .8125rem; color: var(--stone); border-top: 1px solid var(--rule); }
+.pick-foot .bpb-logo { display: inline-block; height: 2.8em; width: auto; vertical-align: middle; margin: -.5em .35em -.4em; }
 
 /* Sin hover (pantallas táctiles): los dos se ven a color desde el inicio */
 @media (hover: none) {
@@ -95,6 +96,12 @@
   .model__img { flex: none; height: min(34svh, 300px); }
   .model__text { justify-items: start; text-align: left; flex: 0 1 15rem; min-width: 0; min-height: 0; }
   .model__mark { font-size: min(36svh, 70vw); left: 30%; }
+}
+
+@media (max-width: 820px) {
+  .pick-foot { padding-block: 10px 12px; }
+  .pick-foot__sep { display: none; }
+  .pick-foot__made { display: block; margin-top: 2px; }
 }
 
 @media (max-width: 820px) and (max-height: 700px) {
