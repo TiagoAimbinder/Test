@@ -1,0 +1,89 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "radial-spotlight-glow",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-10-20T17:45:19.300Z",
+        "reason": "Claude: unchosen decision-round sketch (Siembra nocturna), never shipped"
+      },
+      {
+        "rule": "buried-raster",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-10-20T17:53:54.867Z",
+        "reason": "Claude: inactive mechanism views are opacity 0 by design for the crossfade; each becomes visible when its point is active (verified in browser)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-10-20T17:53:55.073Z",
+        "reason": "Claude: .section has 80-160px padding-top above its border (measured 81px offset); stage column bottom rule sits under a padded picker"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-10-20T17:54:11.519Z",
+        "reason": "Claude: browser computes .mech__figure at 48px and its km/h unit at 19.2px; detector misses the .mech__point .mech__figure rule"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-10-20T17:54:11.750Z",
+        "reason": "Claude: no rule sets green text on green; primary buttons hover to #0a0b0a on #5cb367 (verified computed styles); other low-contrast checks were clean in browser review"
+      },
+      {
+        "rule": "buried-raster",
+        "value": "*",
+        "files": [
+          "index-english.html"
+        ],
+        "createdAt": "2026-10-20T18:13:31.913Z",
+        "reason": "Claude: same markup/CSS as index.html, where this finding was verified as a false positive in the browser (crossfade views, 80px section padding, computed figure units 19px, no green-on-green hover rule)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index-english.html"
+        ],
+        "createdAt": "2026-10-20T18:13:32.125Z",
+        "reason": "Claude: same markup/CSS as index.html, where this finding was verified as a false positive in the browser (crossfade views, 80px section padding, computed figure units 19px, no green-on-green hover rule)"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "index-english.html"
+        ],
+        "createdAt": "2026-10-20T18:13:32.353Z",
+        "reason": "Claude: same markup/CSS as index.html, where this finding was verified as a false positive in the browser (crossfade views, 80px section padding, computed figure units 19px, no green-on-green hover rule)"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "index-english.html"
+        ],
+        "createdAt": "2026-10-20T18:13:32.611Z",
+        "reason": "Claude: same markup/CSS as index.html, where this finding was verified as a false positive in the browser (crossfade views, 80px section padding, computed figure units 19px, no green-on-green hover rule)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Elegí el mundo visual de Simpliseedty",
+  "question": "Mano más segura, ahora con los renders del S1. Elegí una dirección.",
+  "options": [
+    {
+      "id": "grounded-stand",
+      "kind": "grounded",
+      "label": "Stand de exposición",
+      "lineage": "El S1 en su pedestal de Expoagro, bajo un foco cenital",
+      "thesis": "El producto es la escena: el S1 a gran escala bajo una luz, el resto de la página es el stand alrededor.",
+      "palette": ["#0A0B0A", "#141614", "#4FA35A", "#EDEDE6"],
+      "materials": ["escenario negro", "foco cenital", "placa de exhibición"],
+      "viewport": "Render 3/4 centrado bajo el foco, titular y Consultar a la izquierda, placa de specs a la derecha.",
+      "risk": "Es el lenguaje de lanzamiento de producto premium: seguro y prolijo, poco propio del campo.",
+      "html": ".impeccable/mocks/decision/r1-stand.html"
+    },
+    {
+      "id": "grounded-lamina",
+      "kind": "grounded",
+      "label": "Lámina técnica BPB",
+      "lineage": "Los planos de ingeniería de BPB: cotas, grilla y rótulo de plano",
+      "thesis": "El S1 presentado como pieza de ingeniería: cotas reales, grilla de dibujo y un rótulo de plano con los datos.",
+      "palette": ["#111312", "#1C1F1D", "#4FA35A", "#E6E8E1"],
+      "materials": ["grilla de dibujo", "líneas de cota", "rótulo de plano"],
+      "viewport": "Render lateral con cotas 38 × 162 cm en verde, titular y Consultar a la izquierda, rótulo con specs abajo a la derecha.",
+      "risk": "Le habla mejor al OEM que al productor; si se abusa de las cotas, parece un catálogo técnico.",
+      "html": ".impeccable/mocks/decision/r1-lamina.html"
+    },
+    {
+      "id": "grounded-familia",
+      "kind": "grounded",
+      "label": "Familia BPB en oscuro",
+      "lineage": "El sistema de bpbargentina.com y las B&P, llevado a la clave oscura de BPB Group",
+      "thesis": "Simpliseedty se ve como un sitio más del grupo: mismo header, mismos bloques, verde como acento propio.",
+      "palette": ["#0C0C0C", "#151715", "#4FA35A", "#BABABF"],
+      "materials": ["Manrope", "bloques redondeados", "marquesina de valores"],
+      "viewport": "Header de la familia, hero en panel redondeado con titular y render, franja BPB + ISO 9001 y marquesina abajo.",
+      "risk": "Máxima coherencia de grupo y mínima identidad propia: se parece a lo que ya existe.",
+      "html": ".impeccable/mocks/decision/r1-familia.html"
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "buildPath": { "value": "code" },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "El estándar de la categoría",
+    "thesis": "Una página de producto como Precision Planting vSet, John Deere ExactEmerge o Väderstad Tempo, en oscuro.",
+    "palette": ["#0E1110", "#4FA35A", "#F2F2F2"],
+    "materials": ["foto de lote", "render", "grilla de beneficios"],
+    "viewport": "Foto de lote a sangre con titular, render recortado y fila de beneficios con íconos.",
+    "risk": "Indistinguible de la competencia, por diseño."
+  },
+  "steer": true
+}

@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-21T18:26:22.058Z",
+  "title": "Design System: Simpliseedty",
+  "extensions": {
+    "colorMeta": {
+      "green": {
+        "role": "primary",
+        "displayName": "Verde S1",
+        "canonical": "#62bb46",
+        "tonalRamp": [
+          "oklch(24% 0.07 138)",
+          "oklch(34% 0.10 138)",
+          "oklch(45% 0.13 138)",
+          "oklch(57% 0.15 138)",
+          "oklch(71% 0.17 138)",
+          "oklch(80% 0.13 138)",
+          "oklch(88% 0.08 138)",
+          "oklch(95% 0.04 138)"
+        ]
+      },
+      "green-hover": {
+        "role": "primary",
+        "displayName": "Verde S1 Encendido",
+        "canonical": "#7ccb63",
+        "tonalRamp": [
+          "oklch(24% 0.07 138)",
+          "oklch(34% 0.10 138)",
+          "oklch(45% 0.12 138)",
+          "oklch(57% 0.14 138)",
+          "oklch(68% 0.15 138)",
+          "oklch(77% 0.15 138)",
+          "oklch(87% 0.09 138)",
+          "oklch(95% 0.04 138)"
+        ]
+      },
+      "green-mark": {
+        "role": "primary",
+        "displayName": "Verde S1 Tenue",
+        "canonical": "rgba(98, 187, 70, .14)",
+        "tonalRamp": [
+          "oklch(24% 0.07 138)",
+          "oklch(34% 0.10 138)",
+          "oklch(45% 0.13 138)",
+          "oklch(57% 0.15 138)",
+          "oklch(71% 0.17 138)",
+          "oklch(80% 0.13 138)",
+          "oklch(88% 0.08 138)",
+          "oklch(95% 0.04 138)"
+        ]
+      },
+      "green-ring": {
+        "role": "primary",
+        "displayName": "Anillo Verde",
+        "canonical": "rgba(98, 187, 70, .22)",
+        "tonalRamp": [
+          "oklch(24% 0.07 138)",
+          "oklch(34% 0.10 138)",
+          "oklch(45% 0.13 138)",
+          "oklch(57% 0.15 138)",
+          "oklch(71% 0.17 138)",
+          "oklch(80% 0.13 138)",
+          "oklch(88% 0.08 138)",
+          "oklch(95% 0.04 138)"
+        ]
+      },
+      "stage": {
+        "role": "neutral",
+        "displayName": "Negro Escenario",
+        "canonical": "#0a0b0a",
+        "tonalRamp": [
+          "oklch(14% 0.003 145)",
+          "oklch(19% 0.005 145)",
+          "oklch(26% 0.005 145)",
+          "oklch(34% 0.006 145)",
+          "oklch(48% 0.006 145)",
+          "oklch(63% 0.006 145)",
+          "oklch(80% 0.005 145)",
+          "oklch(95% 0.004 145)"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Grafito",
+        "canonical": "#141614",
+        "tonalRamp": [
+          "oklch(14% 0.005 145)",
+          "oklch(19% 0.005 145)",
+          "oklch(26% 0.005 145)",
+          "oklch(34% 0.006 145)",
+          "oklch(48% 0.006 145)",
+          "oklch(63% 0.006 145)",
+          "oklch(80% 0.005 145)",
+          "oklch(95% 0.004 145)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Regla",
+        "canonical": "#262826",
+        "tonalRamp": [
+          "oklch(15% 0.005 145)",
+          "oklch(20% 0.005 145)",
+          "oklch(26% 0.005 145)",
+          "oklch(34% 0.006 145)",
+          "oklch(48% 0.006 145)",
+          "oklch(63% 0.006 145)",
+          "oklch(80% 0.005 145)",
+          "oklch(95% 0.004 145)"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Regla Marcada",
+        "canonical": "#3a3d3a",
+        "tonalRamp": [
+          "oklch(15% 0.006 145)",
+          "oklch(22% 0.006 145)",
+          "oklch(28% 0.006 145)",
+          "oklch(34% 0.006 145)",
+          "oklch(48% 0.006 145)",
+          "oklch(63% 0.006 145)",
+          "oklch(80% 0.005 145)",
+          "oklch(95% 0.004 145)"
+        ]
+      },
+      "bone": {
+        "role": "neutral",
+        "displayName": "Hueso",
+        "canonical": "#edede6",
+        "tonalRamp": [
+          "oklch(18% 0.01 110)",
+          "oklch(30% 0.01 110)",
+          "oklch(42% 0.01 110)",
+          "oklch(55% 0.01 110)",
+          "oklch(67% 0.01 110)",
+          "oklch(79% 0.01 110)",
+          "oklch(88% 0.01 110)",
+          "oklch(94% 0.01 110)"
+        ]
+      },
+      "stone": {
+        "role": "neutral",
+        "displayName": "Piedra",
+        "canonical": "#8a8f86",
+        "tonalRamp": [
+          "oklch(18% 0.015 130)",
+          "oklch(28% 0.015 130)",
+          "oklch(40% 0.015 130)",
+          "oklch(52% 0.015 130)",
+          "oklch(63% 0.015 130)",
+          "oklch(74% 0.013 130)",
+          "oklch(85% 0.01 130)",
+          "oklch(95% 0.006 130)"
+        ]
+      },
+      "stone-soft": {
+        "role": "neutral",
+        "displayName": "Piedra Clara",
+        "canonical": "#a9aca3",
+        "tonalRamp": [
+          "oklch(18% 0.013 120)",
+          "oklch(28% 0.013 120)",
+          "oklch(40% 0.013 120)",
+          "oklch(52% 0.013 120)",
+          "oklch(63% 0.013 120)",
+          "oklch(73% 0.013 120)",
+          "oklch(85% 0.01 120)",
+          "oklch(95% 0.006 120)"
+        ]
+      },
+      "guide-line": {
+        "role": "neutral",
+        "displayName": "Línea Guía",
+        "canonical": "rgba(237, 237, 230, .45)",
+        "tonalRamp": [
+          "oklch(18% 0.01 110)",
+          "oklch(30% 0.01 110)",
+          "oklch(42% 0.01 110)",
+          "oklch(55% 0.01 110)",
+          "oklch(67% 0.01 110)",
+          "oklch(79% 0.01 110)",
+          "oklch(88% 0.01 110)",
+          "oklch(94% 0.01 110)"
+        ]
+      },
+      "danger": {
+        "role": "tertiary",
+        "displayName": "Error Terracota",
+        "canonical": "#e2826f",
+        "tonalRamp": [
+          "oklch(22% 0.06 35)",
+          "oklch(32% 0.09 35)",
+          "oklch(43% 0.12 35)",
+          "oklch(55% 0.14 35)",
+          "oklch(64% 0.13 35)",
+          "oklch(71% 0.12 35)",
+          "oklch(83% 0.07 35)",
+          "oklch(94% 0.03 35)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "mark": {
+        "displayName": "Mark",
+        "purpose": "\"S1\" gigante del hero en una sola pieza, verde tenue, decorativo (aria-hidden)."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Titular del hero, centrado y balanceado, máximo ~22ch."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Títulos de sección (h2)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Puntos del recorrido del mecanismo (máx. ~18ch); piedra inactivo, hueso activo."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Cifra destacada de un punto (10–30 mbar, 36 slots); unidad al 40% en piedra."
+      },
+      "note-value": {
+        "displayName": "Note value",
+        "purpose": "Dato de una anotación de característica del hero."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Línea de apoyo bajo titulares, en piedra clara."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido de la página."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Navegación, etiquetas de campo, títulos de columna del footer."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Subtítulo de placa, línea base del footer, errores."
+      },
+      "tag": {
+        "displayName": "Tag",
+        "purpose": "Etiqueta en línea al final de un título (\"Patentado\")."
+      }
+    },
+    "shadows": [
+      {
+        "name": "render-hero",
+        "value": "drop-shadow(0 40px 60px rgba(0, 0, 0, .65))",
+        "purpose": "filter sobre el render frontal del hero."
+      },
+      {
+        "name": "render",
+        "value": "drop-shadow(0 28px 36px rgba(0, 0, 0, .55))",
+        "purpose": "filter sobre las vistas del render en el mecanismo."
+      },
+      {
+        "name": "ground-mask",
+        "value": "mask-image: linear-gradient(to bottom, transparent 0%, #000 42%, #000 72%, transparent 100%)",
+        "purpose": "Funde la foto de lote del hero con el negro arriba y abajo."
+      },
+      {
+        "name": "header-glass",
+        "value": "background: rgba(10, 11, 10, .72); backdrop-filter: blur(14px) saturate(1.2)",
+        "purpose": "Única superficie con blur: el header fijo."
+      },
+      {
+        "name": "note-dot-ring",
+        "value": "0 0 0 4px rgba(98, 187, 70, .22)",
+        "purpose": "Anillo del punto de anotación; trazo, no elevación."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Curva única del sistema: carga del hero, cruce de vistas, empujones."
+      },
+      {
+        "name": "s1-settle",
+        "value": "opacity 0→1; translateY(5svh) scale(.985) → none; .95s ease-out .1s",
+        "purpose": "El render del hero se asienta sobre el lote al cargar."
+      },
+      {
+        "name": "mark-rise",
+        "value": "opacity 0→1; clip-path inset(100% 0 0 0) → inset(0); translateY 3svh → 0; 1.2s ease-out",
+        "purpose": "El \"S1\" tenue sube desde el campo al cargar."
+      },
+      {
+        "name": "note-dot",
+        "value": "opacity 0→1; scale 0→1; .35s ease-out; delay var(--d)",
+        "purpose": "Primer trazo de cada anotación: el punto junto al producto."
+      },
+      {
+        "name": "note-line",
+        "value": "scaleX 0→1; .5s ease-out; delay var(--d) + .12s; transform-origin del lado del producto",
+        "purpose": "La línea guía se dibuja hacia afuera."
+      },
+      {
+        "name": "note-text",
+        "value": "opacity 0→1; .4s ease-out; delay var(--d) + .38s",
+        "purpose": "Solo el texto de la anotación se funde al final."
+      },
+      {
+        "name": "note-stagger",
+        "value": "--d: .65s / .74s / .83s / .92s",
+        "purpose": "Escalonado de 90ms entre las cuatro anotaciones."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "note-fade .3s ease-out .2s; sin desplazamientos, sin trazados; scroll-behavior: auto",
+        "purpose": "Con prefers-reduced-motion: reduce solo queda un fundido de las anotaciones."
+      },
+      {
+        "name": "view-fade",
+        "value": "opacity .6s, transform .9s (scale .97 a 1)",
+        "purpose": "Cruce entre las seis vistas del render cuando cambia el punto activo."
+      },
+      {
+        "name": "nudge",
+        "value": "transform .3s cubic-bezier(.16, 1, .3, 1); translateX(3px) / translateY(2px)",
+        "purpose": "Empujón de la flecha de la píldora y del link con flecha en hover; se anula con prefers-reduced-motion."
+      },
+      {
+        "name": "header-rule",
+        "value": "border-color .3s",
+        "purpose": "La regla inferior del header aparece al hacer scroll."
+      },
+      {
+        "name": "status-fade",
+        "value": "opacity 0→1; .25s ease-out",
+        "purpose": "El mensaje de estado del formulario entra con un fundido."
+      },
+      {
+        "name": "state",
+        "value": ".2s",
+        "purpose": "Color, fondo y borde de botones, chips y campos."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1100px"
+      },
+      {
+        "name": "mobile",
+        "value": "820px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "La consulta. Uno por bloque como máximo.",
+      "html": "<button class=\"ds-btn-primary\">Consultar por el S1</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 6px; border: 1px solid transparent; background: #62bb46; color: #0a0b0a; font: 700 1rem/1 Manrope, system-ui, sans-serif; cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; } .ds-btn-primary:hover { background: #7ccb63; } .ds-btn-primary:focus-visible { outline: 2px solid #62bb46; outline-offset: 3px; } .ds-btn-primary[disabled] { opacity: .55; cursor: progress; }"
+    },
+    {
+      "name": "Píldora del hero",
+      "kind": "button",
+      "refersTo": "button-pill",
+      "description": "Primario del hero (solo ahí): píldora verde con círculo y flecha.",
+      "html": "<a class=\"ds-btn-pill\" href=\"#\">Consultar por el S1 <i><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></i></a>",
+      "css": ".ds-btn-pill { display: inline-flex; align-items: center; gap: 14px; min-height: 56px; padding: 6px 7px 6px 26px; border-radius: 100px; background: #62bb46; color: #0a0b0a; font: 800 1rem Manrope, system-ui, sans-serif; text-decoration: none; transition: background-color .2s; } .ds-btn-pill i { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #0a0b0a; color: #62bb46; transition: transform .3s cubic-bezier(.16, 1, .3, 1); } .ds-btn-pill:hover { background: #7ccb63; } .ds-btn-pill:hover i { transform: translateX(3px); } .ds-btn-pill:focus-visible { outline: 2px solid #62bb46; outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-btn-pill i { transition: none; } }"
+    },
+    {
+      "name": "Link con flecha",
+      "kind": "button",
+      "refersTo": "link-arrow",
+      "description": "Acción secundaria del hero: texto con flecha hacia abajo y subrayado de 1px.",
+      "html": "<div class=\"ds-la-wrap\"><a class=\"ds-link-arrow\" href=\"#\">Ver cómo funciona <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M6 13l6 6 6-6\"/></svg></a></div>",
+      "css": ".ds-la-wrap { padding: 16px; background: #0a0b0a; } .ds-link-arrow { display: inline-flex; align-items: center; gap: 8px; padding: 10px 2px; font: 700 1rem Manrope, system-ui, sans-serif; color: #edede6; text-decoration: none; border-bottom: 1px solid rgba(237, 237, 230, .45); transition: color .2s, border-color .2s; } .ds-link-arrow svg { transition: transform .3s cubic-bezier(.16, 1, .3, 1); } .ds-link-arrow:hover { color: #62bb46; border-color: #62bb46; } .ds-link-arrow:hover svg { transform: translateY(2px); } .ds-link-arrow:focus-visible { outline: 2px solid #62bb46; outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-link-arrow svg { transition: none; } }"
+    },
+    {
+      "name": "Anotación de característica",
+      "kind": "custom",
+      "refersTo": "feature-note",
+      "description": "Dato y bajada sin caja, anclados a la caja del render, con línea guía de 1px y punto Verde S1 hacia el producto.",
+      "html": "<ul class=\"ds-notes\"><li class=\"ds-note ds-note--l\"><strong>36 slots</strong><span>Disco de alta singulación</span></li><li class=\"ds-note ds-note--r\"><strong class=\"is-accent\">Patentado</strong><span>Transición disco-correa</span></li></ul>",
+      "css": ".ds-notes { --reach: 72px; list-style: none; margin: 0; padding: 32px 24px; display: flex; justify-content: space-between; gap: 220px; background: #0a0b0a; color: #edede6; font-family: Manrope, system-ui, sans-serif; } .ds-note { position: relative; display: grid; gap: 4px; width: max-content; max-width: 15rem; } .ds-note strong { font-size: 1.5rem; line-height: 1.1; font-weight: 800; letter-spacing: -.01em; font-variant-numeric: tabular-nums; } .ds-note strong.is-accent { color: #62bb46; } .ds-note span { font-size: .9375rem; line-height: 1.35; color: #a9aca3; } .ds-note::after { content: \"\"; position: absolute; top: .8rem; width: var(--reach); height: 1px; background: rgba(237, 237, 230, .45); } .ds-note::before { content: \"\"; position: absolute; top: calc(.8rem - 4px); width: 9px; height: 9px; border-radius: 50%; background: #62bb46; box-shadow: 0 0 0 4px rgba(98, 187, 70, .22); } .ds-note--l { text-align: right; } .ds-note--l::after { left: calc(100% + 16px); } .ds-note--l::before { left: calc(100% + 12px + var(--reach)); } .ds-note--r::after { right: calc(100% + 16px); } .ds-note--r::before { right: calc(100% + 12px + var(--reach)); }"
+    },
+    {
+      "name": "Selector de vistas",
+      "kind": "chip",
+      "refersTo": "view-chip",
+      "description": "Píldoras que eligen la vista del render en el mecanismo; la activa se invierte.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\">Frente</button><button class=\"ds-chip\" aria-pressed=\"false\">Motor</button><button class=\"ds-chip\" aria-pressed=\"false\">Laterales</button></div>",
+      "css": ".ds-chips { display: flex; gap: 4px; padding: 16px; background: #0a0b0a; } .ds-chip { font: 600 .875rem/1 Manrope, system-ui, sans-serif; color: #a9aca3; background: none; border: 1px solid #262826; border-radius: 100px; min-height: 36px; padding: 0 14px; cursor: pointer; transition: color .2s, border-color .2s, background-color .2s; } .ds-chip:hover { color: #edede6; border-color: #3a3d3a; } .ds-chip[aria-pressed=\"true\"] { color: #0a0b0a; background: #edede6; border-color: #edede6; } .ds-chip:focus-visible { outline: 2px solid #62bb46; outline-offset: 3px; }"
+    },
+    {
+      "name": "Placa de exhibición",
+      "kind": "card",
+      "refersTo": "plaque",
+      "description": "Ficha del producto: filas con regla de 1px, etiqueta a la izquierda, dato tabular a la derecha.",
+      "html": "<div class=\"ds-plaque\"><p class=\"ds-plaque-title\">Simpliseedty S1 <small>Ficha técnica</small></p><dl><div class=\"ds-row\"><dt>Slots por disco</dt><dd>36</dd></div><div class=\"ds-row\"><dt>Presión de aire</dt><dd>10–30 mbar, positiva</dd></div><div class=\"ds-row\"><dt>Medidas</dt><dd>38 × 162 cm</dd></div></dl></div>",
+      "css": ".ds-plaque { background: #0a0b0a; color: #edede6; font-family: Manrope, system-ui, sans-serif; padding: 24px; max-width: 420px; } .ds-plaque-title { margin: 0; font-size: 1.125rem; font-weight: 800; letter-spacing: -.01em; padding-bottom: 14px; border-bottom: 1px solid #3a3d3a; } .ds-plaque-title small { display: block; margin-top: 4px; font-size: .875rem; font-weight: 500; color: #8a8f86; letter-spacing: 0; } .ds-plaque dl { margin: 0; } .ds-row { display: flex; justify-content: space-between; gap: 16px; padding: 15px 0; border-bottom: 1px solid #262826; } .ds-row dt { color: #8a8f86; } .ds-row dd { margin: 0; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Campo de formulario",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Campo con etiqueta visible, fondo grafito, foco verde y error terracota.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-n\">Nombre</label><input id=\"ds-n\" placeholder=\"Con código de área\"><p class=\"ds-error\">Ingresá tu nombre.</p></div>",
+      "css": ".ds-field { display: grid; gap: 8px; padding: 16px; background: #0a0b0a; font-family: Manrope, system-ui, sans-serif; } .ds-field label { font-size: .9375rem; font-weight: 600; color: #edede6; } .ds-field input { font: 500 1rem/1.4 Manrope, system-ui, sans-serif; color: #edede6; background: #141614; border: 1px solid #3a3d3a; border-radius: 6px; padding: 14px 16px; transition: border-color .2s, background-color .2s; } .ds-field input:hover { border-color: #4d514d; } .ds-field input:focus { outline: none; border-color: #62bb46; background: #181a18; } .ds-field input:focus-visible { outline: 2px solid #62bb46; outline-offset: 1px; } .ds-field input::placeholder { color: #a9aca3; } .ds-error { margin: 0; font-size: .875rem; color: #e2826f; }"
+    },
+    {
+      "name": "Header",
+      "kind": "nav",
+      "refersTo": "button-header",
+      "description": "Header fijo translúcido: wordmark, links en piedra clara, ES/EN y Consultar.",
+      "html": "<header class=\"ds-header\"><strong class=\"ds-mark\">SIMPLI<span>SEED</span>TY</strong><nav class=\"ds-nav\"><a href=\"#\">Producto</a><a href=\"#\">Especificaciones</a><span class=\"ds-lang\"><span>ES</span><a href=\"#\">EN</a></span><a class=\"ds-cta\" href=\"#\">Consultar</a></nav></header>",
+      "css": ".ds-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 72px; padding: 0 32px; background: rgba(10, 11, 10, .72); backdrop-filter: blur(14px) saturate(1.2); border-bottom: 1px solid #262826; font-family: Manrope, system-ui, sans-serif; } .ds-mark { color: #edede6; letter-spacing: .08em; font-weight: 800; } .ds-mark span { color: #62bb46; } .ds-nav { display: flex; align-items: center; gap: 28px; font-size: .9375rem; font-weight: 600; } .ds-nav a { color: #a9aca3; text-decoration: none; transition: color .2s; } .ds-nav a:hover { color: #edede6; } .ds-lang { display: inline-flex; gap: 2px; font-size: .875rem; } .ds-lang > * { padding: 4px 6px; border-radius: 4px; } .ds-lang span { color: #edede6; } .ds-nav .ds-cta { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 6px; background: #62bb46; color: #0a0b0a; font-weight: 700; } .ds-nav .ds-cta:hover { background: #7ccb63; color: #0a0b0a; } .ds-nav a:focus-visible { outline: 2px solid #62bb46; outline-offset: 3px; }"
+    },
+    {
+      "name": "Etiqueta",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Etiqueta en línea al final de un título; la variante de acento marca un hecho distintivo (\"Patentado\").",
+      "html": "<p class=\"ds-tag-demo\">Del disco a la correa. <span class=\"ds-tag ds-tag--accent\">Patentado</span> <span class=\"ds-tag\">ISOBUS</span></p>",
+      "css": ".ds-tag-demo { margin: 0; padding: 16px; background: #0a0b0a; color: #edede6; font: 800 1.75rem/1.08 Manrope, system-ui, sans-serif; letter-spacing: -.02em; } .ds-tag { display: inline-flex; vertical-align: middle; margin-left: .35em; letter-spacing: 0; line-height: 1.3; border: 1px solid #3a3d3a; color: #a9aca3; border-radius: 4px; padding: 4px 10px; font-size: .8125rem; font-weight: 700; } .ds-tag--accent { border-color: #62bb46; color: #62bb46; }"
+    },
+    {
+      "name": "Hero de producto",
+      "kind": "custom",
+      "refersTo": "mark",
+      "description": "Lote de noche enmascarado, \"S1\" gigante en verde tenue detrás, titular centrado y producto en el flujo debajo, sin pisar el subtítulo.",
+      "html": "<section class=\"ds-hero\"><div class=\"ds-ground\"></div><p class=\"ds-mark\" aria-hidden=\"true\">S1</p><h1 class=\"ds-hero-h1\">Del disco al fondo del surco.</h1><p class=\"ds-hero-sub\"><strong>Simpliseedty <em>S1</em></strong>, el dosificador de semillas de precisión desarrollado en Argentina.</p><div class=\"ds-product\"></div></section>",
+      "css": ".ds-hero { position: relative; isolation: isolate; overflow: hidden; height: 420px; background: #0a0b0a; color: #edede6; font-family: Manrope, system-ui, sans-serif; text-align: center; padding-top: 32px; } .ds-ground { position: absolute; left: 0; right: 0; bottom: 0; height: 74%; z-index: -3; background: linear-gradient(170deg, #1a2416, #0d130c 60%, #182014); -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 42%, #000 72%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0%, #000 42%, #000 72%, transparent 100%); } .ds-mark { position: absolute; left: 50%; top: 80px; z-index: -2; transform: translateX(-50%); margin: 0; font-size: 300px; white-space: nowrap; line-height: .8; font-weight: 800; letter-spacing: -.04em; color: rgba(98, 187, 70, .14); pointer-events: none; } .ds-hero-h1 { margin: 0 auto; font-size: 2.5rem; line-height: 1; font-weight: 800; letter-spacing: -.03em; max-width: 22ch; text-wrap: balance; } .ds-hero-sub { margin: 16px auto 0; font-size: 1.125rem; color: #a9aca3; max-width: 62ch; } .ds-hero-sub strong { color: #edede6; font-weight: 700; } .ds-hero-sub em { font-style: normal; color: #62bb46; } .ds-product { position: absolute; left: 50%; top: 190px; width: 90px; height: 300px; transform: translateX(-50%); border-radius: 40px 40px 6px 6px; background: linear-gradient(#62bb46 0 34%, #1e221e 34%); filter: drop-shadow(0 40px 60px rgba(0, 0, 0, .65)); }"
+    },
+    {
+      "name": "Escenario del mecanismo",
+      "kind": "custom",
+      "refersTo": "stage",
+      "description": "Escenario negro con piso de grafito donde el render alterna seis vistas.",
+      "html": "<div class=\"ds-stage\"><span class=\"ds-floor\"></span><span class=\"ds-render\"></span></div>",
+      "css": ".ds-stage { position: relative; isolation: isolate; height: 320px; background: #0a0b0a; overflow: hidden; } .ds-floor { position: absolute; left: 0; right: 0; bottom: 0; z-index: -2; height: 18%; background: linear-gradient(#141614, #0a0b0a); border-top: 1px solid #262826; } .ds-render { position: absolute; left: 50%; bottom: 7%; width: 70px; height: 240px; transform: translateX(-50%); border-radius: 30px 30px 6px 6px; background: linear-gradient(#62bb46 0 34%, #1e221e 34%); filter: drop-shadow(0 28px 36px rgba(0, 0, 0, .55)); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "La pieza sobre el lote de noche",
+    "overview": "El S1 es el objeto héroe: un render frontal enorme que sangra por el borde inferior, parado sobre un lote de soja de noche graduado en oscuro, con un \"S1\" gigante en Verde S1 tenue detrás, que asoma a ambos lados. Todo lo demás (titulares, datos, formulario) es el mobiliario alrededor de la pieza y nunca compite con ella. El texto vive sobre el negro, en hueso y gris piedra.\n\nFuera del hero, la página es un stand de exposición sobrio: negro de escenario, secciones separadas por reglas de 1px y datos ordenados como en una placa de museo (etiqueta gris a la izquierda, dato a la derecha). La profundidad se arma solo por capas (render sobre letras sobre lote, render sobre piso en el mecanismo); la única sombra del sistema es la del render. Un único acento, el Verde S1 del storyboard y los renders 2026, marca acción, medida y la designación \"S1\".\n\nSe rechaza la landing agtech con foto de lote a pleno color, grilla de íconos y split hero genérico, y el mundo menta/Raleway anterior. Simpliseedty va en clave oscura dentro de la familia BPB (Manrope en todos los sitios del grupo, un color de acento por marca).",
+    "keyCharacteristics": [
+      "El render del producto es el elemento más grande de cada vista donde aparece y el único con sombra.",
+      "Lote de noche como suelo del hero, graduado en oscuro y enmascarado hacia el negro arriba y abajo.",
+      "\"S1\" gigante en una sola pieza, en verde al 14%, detrás del producto.",
+      "Un solo acento, el Verde S1, el mismo verde del cabezal del producto.",
+      "Anotaciones de plano técnico y placas de exhibición: sin caja, líneas y reglas de 1px, dato en 800, bajada en gris.",
+      "Manrope en una sola familia, titulares en 800 con tracking negativo.",
+      "Una sola secuencia de carga: el render se asienta, el \"S1\" sube desde el campo y las anotaciones se dibujan punto, línea y dato.",
+      "En el mecanismo el producto gira en su pedestal: cada punto del recorrido muestra una de las seis vistas del render."
+    ],
+    "rules": [
+      {
+        "name": "The Verde S1 Rule",
+        "body": "El verde existe porque el producto es verde. Se usa para acción (botón principal, hover, foco), medida (cotas), confirmación y el punto de las líneas guía y la designación \"S1\" (en texto o como marca tenue del hero); nunca como fondo de sección, degradado ambiental ni decoración ajena al nombre del producto.",
+        "section": "colors"
+      },
+      {
+        "name": "The Producto Primero Rule",
+        "body": "El render es lo más grande de la vista y lo único con sombra. El lote, el \"S1\" tenue y las anotaciones están detrás o alrededor; ninguno lo tapa ni le disputa contraste.",
+        "section": "colors"
+      },
+      {
+        "name": "The Dato Tabular Rule",
+        "body": "Todo dato numérico de placa, anotación, canal o cifra usa font-variant-numeric: tabular-nums y va en 600 a 800; la etiqueta o bajada que lo acompaña va en peso regular y en piedra.",
+        "section": "typography"
+      },
+      {
+        "name": "The Una Familia Rule",
+        "body": "Manrope es la única tipografía. La jerarquía sale de peso (400 a 800), tamaño y color, no de una segunda familia ni de mayúsculas espaciadas.",
+        "section": "typography"
+      },
+      {
+        "name": "The Una Sombra Rule",
+        "body": "La única sombra de profundidad del sistema es el drop-shadow sobre renders con fondo transparente. Botones, anotaciones, placas y campos quedan planos y se separan con líneas, reglas o bordes de 1px. El anillo del punto de anotación (box-shadow: 0 0 0 4px en green-ring) es un trazo, no una elevación.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Lote Enmascarado Rule",
+        "body": "La foto de lote es suelo, no fondo: siempre graduada en oscuro, enmascarada hacia el negro arriba y abajo y debajo del producto. Nunca a pleno color ni detrás del titular.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Una Vez Rule",
+        "body": "El movimiento de carga ocurre una sola vez, en el hero, y nunca condiciona la visibilidad del contenido. El resto del movimiento del sitio responde a una acción: el cruce de vistas del mecanismo (0.6s / 0.9s), el empujón de las flechas en hover, la regla del header al hacer scroll (0.3s) y el fundido de 0.25s del mensaje de estado del formulario.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do dejar que el render del producto sea el elemento más grande de cada vista donde aparece y el único con sombra (drop-shadow).",
+      "Do presentar datos como filas de placa: regla de 1px (rule), etiqueta en piedra a la izquierda, dato tabular en hueso a la derecha.",
+      "Do reservar el verde (green) para acción, medida, confirmación y la designación \"S1\".",
+      "Do graduar en oscuro y enmascarar hacia el negro cualquier foto de lote, y ponerla debajo del producto.",
+      "Do anotar las características del hero como en un plano: dato y bajada sin caja, línea guía de 1px y punto verde hacia el producto.",
+      "Do usar Manrope 800 con tracking negativo en todos los titulares."
+    ],
+    "donts": [
+      "Don't usar una foto de lote a pleno color, detrás del titular o como argumento en lugar del producto.",
+      "Don't usar grillas de íconos ni split hero genérico.",
+      "Don't elevar botones, anotaciones, placas o campos con sombras, ni meter las anotaciones en tarjetas; separar con reglas o bordes de 1px.",
+      "Don't introducir un segundo color de acento ni volver al menta/Raleway anterior.",
+      "Don't usar el verde como fondo de sección o en degradados ambientales; la marca tenue es solo el \"S1\" del hero.",
+      "Don't usar etiquetas como rótulos sobre títulos de sección; van en línea, solo para un hecho del contenido."
+    ]
+  }
+}

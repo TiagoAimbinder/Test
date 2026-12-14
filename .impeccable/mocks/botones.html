@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alternativas de botones</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--stage:#0a0b0a;--graphite:#141614;--rule:#262826;--rule-strong:#3a3d3a;--green:#62bb46;--green-hover:#7ccb63;--bone:#edede6;--stone:#8a8f86;--stone-soft:#a9aca3}
+*{box-sizing:border-box;margin:0}
+body{background:var(--stage);color:var(--bone);font-family:Manrope,sans-serif;padding:40px 16px}
+h1{font-size:1.75rem;font-weight:800;text-align:center}
+.intro{color:var(--stone-soft);text-align:center;margin:8px auto 40px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,560px),1fr));gap:20px;max-width:1240px;margin:0 auto}
+.card{position:relative;border:1px solid var(--rule);border-radius:12px;overflow:hidden;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end}
+.card::before{content:"";position:absolute;inset:0;background:url(../../img/s1/hero-lote.webp) center 70%/cover;opacity:.9}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--stage) 0%,transparent 45%,transparent 70%,var(--stage))}
+.label{position:absolute;top:18px;left:20px;z-index:1;font-weight:800;font-size:1.125rem}
+.label small{display:block;font-weight:500;font-size:.875rem;color:var(--stone-soft);margin-top:2px;max-width:44ch}
+.row{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:24px 20px 28px}
+a{text-decoration:none;color:inherit;cursor:pointer}
+svg{width:18px;height:18px;flex:none}
+
+/* A: píldora con flecha */
+.a1{display:inline-flex;align-items:center;gap:14px;padding:6px 6px 6px 24px;min-height:54px;border-radius:100px;background:var(--green);color:var(--stage);font-weight:800}
+.a1 i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--stage);color:var(--green);transition:transform .25s}
+.a1:hover{background:var(--green-hover)} .a1:hover i{transform:rotate(-45deg)}
+.a2{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:10px 4px;border-bottom:1px solid rgba(237,237,230,.45)}
+.a2:hover{border-color:var(--green);color:var(--green)}
+
+/* B: industrial recto */
+.b1,.b2{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 26px;border-radius:2px;font-weight:800;font-size:.875rem;letter-spacing:.12em;text-transform:uppercase}
+.b1{background:var(--green);color:var(--stage)} .b1:hover{background:var(--green-hover)}
+.b2{border:1px solid var(--bone);color:var(--bone)} .b2:hover{background:var(--bone);color:var(--stage)}
+
+/* C: hueso de alto contraste */
+.c1{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 10px 0 24px;border-radius:100px;background:var(--bone);color:var(--stage);font-weight:800}
+.c1 i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--green);color:var(--stage)}
+.c1:hover{background:#fff}
+.c2{display:inline-flex;align-items:center;min-height:54px;padding:0 24px;border-radius:100px;border:1px solid rgba(237,237,230,.5);font-weight:700}
+.c2:hover{border-color:var(--bone)}
+
+/* D: dato técnico (borde verde + texto) */
+.d1{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 22px;border-radius:6px;border:1px solid var(--green);color:var(--green);font-weight:800;background:rgba(10,11,10,.55)}
+.d1:hover{background:var(--green);color:var(--stage)}
+.d2{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--bone)}
+.d2 span{color:var(--green)}
+.d2:hover{color:var(--green)}
+
+/* Actual */
+.e1,.e2{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:6px;font-weight:700}
+.e1{background:var(--green);color:var(--stage)} .e2{border:1px solid var(--rule-strong)}
+</style></head><body>
+<h1>Alternativas para los botones del hero</h1>
+<p class="intro">Cada tarjeta muestra el botón principal (Consultar por el S1) y el secundario (Ver cómo funciona) sobre el fondo real del hero. Pasá el mouse para ver el estado hover.</p>
+<div class="grid">
+  <div class="card"><p class="label">A · Píldora con flecha<small>Principal verde redondeado con un círculo oscuro y flecha; secundario como link subrayado.</small></p>
+    <div class="row"><a class="a1">Consultar por el S1 <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="a2">Ver cómo funciona <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div></div>
+  <div class="card"><p class="label">B · Industrial recto<small>Bloques rectos, más altos, texto en mayúsculas espaciado; secundario con borde hueso que se rellena.</small></p>
+    <div class="row"><a class="b1">Consultar por el S1 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="b2">Ver cómo funciona</a></div></div>
+  <div class="card"><p class="label">C · Hueso de alto contraste<small>Principal claro con círculo verde y flecha (estilo de la referencia de auriculares); secundario píldora con borde.</small></p>
+    <div class="row"><a class="c1">Consultar por el S1 <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></i></a><a class="c2">Ver cómo funciona</a></div></div>
+  <div class="card"><p class="label">D · Técnico con borde verde<small>Principal con borde y texto verdes que se rellena al pasar el mouse; secundario como texto con flecha verde.</small></p>
+    <div class="row"><a class="d1">Consultar por el S1 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="d2">Ver cómo funciona <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></div></div>
+  <div class="card"><p class="label">Actual<small>Para comparar.</small></p>
+    <div class="row"><a class="e1">Consultar por el S1</a><a class="e2">Ver cómo funciona</a></div></div>
+</div>
+</body></html>
