@@ -32,6 +32,10 @@
     this.canvas.width = Math.round(r.width * dpr);
     this.canvas.height = Math.round(r.height * dpr);
     this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    // Centro horizontal del equipo dentro de su mitad: ahí nacen las semillas
+    var img = this.panel.querySelector('.model__img');
+    var ir = img ? img.getBoundingClientRect() : null;
+    this.cx = ir && ir.width ? (ir.left + ir.width / 2 - r.left) / r.width : .5;
   };
 
   Field.prototype.set = function (on) {
@@ -49,7 +53,7 @@
     this.seeds.push({
       k: k,
       // nacen detrás del equipo, por encima del texto, y suben
-      x: this.w * (.5 + (Math.random() - .5) * .7),
+      x: this.w * (this.cx + (Math.random() - .5) * .8),
       y: this.h * (.4 + Math.random() * .35),
       vy: -(14 + Math.random() * 30),
       sway: 6 + Math.random() * 14,

@@ -1,50 +1,78 @@
-/* Pantalla de entrada: elegir entre S1 y S2. Usa los tokens de simpliseedty.css */
+/* Pantalla de entrada, opción 2: los dos equipos en grande sobre el lote, como el hero de la landing.
+   Usa los tokens de simpliseedty.css */
 
-.pick-page { min-height: 100svh; display: flex; flex-direction: column; overflow-x: hidden; }
+.pick-page { height: 100svh; min-height: 560px; overflow: hidden; }
 
-.pick-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: var(--header-h); flex: none; }
+.pick-header {
+  position: absolute; inset: 0 0 auto; z-index: 5;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px; height: var(--header-h);
+}
 .pick-header .lang { font-weight: 600; }
 .pick-header .lang a { text-decoration: none; color: var(--stone-soft); }
 
-.pick { flex: 1; display: flex; flex-direction: column; min-height: 0; }
-.pick__title {
-  text-align: center; padding: clamp(8px, 2svh, 24px) var(--gutter) 0;
-  font-size: clamp(1rem, 1.4vw, 1.125rem); font-weight: 600; letter-spacing: .01em; color: var(--stone-soft);
+.pick { position: relative; isolation: isolate; height: 100%; }
+
+/* El lote de noche, igual que en el hero */
+.pick__ground { position: absolute; left: 0; right: 0; bottom: 0; height: 74%; z-index: -4; }
+.pick__ground img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center 62%;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 42%, #000 72%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 42%, #000 72%, transparent 100%);
+}
+/* Sombra al pie de cada mitad para que los textos se lean sobre el lote y los equipos */
+.model::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 34%; z-index: 2; pointer-events: none;
+  background: linear-gradient(to top, var(--stage) 8%, rgba(10, 11, 10, .75) 45%, transparent);
 }
 
-.pick__grid { flex: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 0; }
+.pick__title {
+  position: absolute; left: 0; right: 0; top: calc(var(--header-h) + 3svh); z-index: 3;
+  text-align: center; padding-inline: var(--gutter); pointer-events: none;
+  font-size: clamp(2rem, 4.2vw, 4rem); line-height: 1; font-weight: 800; letter-spacing: -.03em;
+}
 
-/* Cada modelo: partículas detrás, letra grande de fondo, render y texto */
+.pick__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); height: 100%; }
+
+/* Cada mitad es el área del hover; el equipo se arrima al centro de la pantalla */
 .model {
-  --tone: 0; /* 0 apagado, 1 encendido */
   position: relative; isolation: isolate; overflow: hidden;
-  display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
-  gap: clamp(16px, 3svh, 32px); padding: 24px var(--gutter) clamp(32px, 6svh, 64px);
   color: inherit; text-decoration: none;
 }
-.model + .model { border-left: 1px solid var(--rule); }
-
 .model__seeds { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; pointer-events: none; }
 
-.model__mark {
-  position: absolute; left: 50%; top: 46%; z-index: -3; transform: translate(-50%, -50%);
-  font-size: min(58svh, 30vw); font-weight: 800; line-height: .8; letter-spacing: -.06em;
-  color: rgba(237, 237, 230, .035); transition: color .7s var(--ease-out);
-  pointer-events: none; user-select: none;
+.model__stage {
+  position: absolute; top: calc(var(--header-h) + 3svh + clamp(2rem, 4.2vw, 4rem) + 4svh);
+  height: 118svh; z-index: 0; pointer-events: none;
 }
+.model--s1 .model__stage { right: clamp(8px, 3vw, 56px); }
+.model--s2 .model__stage { left: clamp(8px, 3vw, 56px); }
 
 .model__img {
-  /* el render cede alto en pantallas bajas para que todo entre sin scroll */
-  height: min(52svh, 600px, calc(100svh - 390px)); min-height: 180px; width: auto; max-width: 100%; object-fit: contain;
-  filter: grayscale(1) brightness(.5) drop-shadow(0 28px 36px rgba(0, 0, 0, .55));
-  transform: scale(.97); transform-origin: 50% 90%;
+  height: 100%; width: auto;
+  filter: grayscale(1) brightness(.5) drop-shadow(0 40px 60px rgba(0, 0, 0, .65));
+  transform: scale(.98); transform-origin: 50% 0;
   transition: filter .7s var(--ease-out), transform .9s var(--ease-out);
 }
 
-/* Altura fija para que los dos nombres queden a la misma altura aunque el texto debajo cambie */
-.model__text { display: grid; justify-items: center; align-content: start; gap: 6px; min-height: 7.75rem; text-align: center; }
+/* Letra gigante en el centro de cada mitad, detrás del equipo */
+.model__mark {
+  position: absolute; left: 50%; top: calc(var(--header-h) + 8svh); z-index: -1; transform: translateX(-50%);
+  font-size: min(64svh, 30vw); font-weight: 800; line-height: .8; letter-spacing: -.05em;
+  color: rgba(237, 237, 230, .04); white-space: nowrap; transition: color .7s var(--ease-out);
+  pointer-events: none; user-select: none;
+}
+
+/* Textos en las esquinas de abajo, hacia afuera */
+.model__text {
+  position: absolute; bottom: calc(clamp(28px, 6svh, 64px) + 28px); z-index: 3;
+  display: grid; align-content: start; gap: 6px; max-width: 22rem;
+  min-height: 8.5rem; /* mismo alto en las dos mitades: los nombres quedan alineados */
+}
+.model--s1 .model__text { left: var(--gutter); justify-items: start; text-align: left; }
+.model--s2 .model__text { right: var(--gutter); justify-items: end; text-align: right; }
+
 .model__name {
-  font-size: clamp(1.75rem, 3.2vw, 2.75rem); font-weight: 800; line-height: 1.05; letter-spacing: -.02em;
+  font-size: clamp(1.75rem, 3vw, 2.75rem); font-weight: 800; line-height: 1.05; letter-spacing: -.02em;
   color: var(--stone); transition: color .5s var(--ease-out);
 }
 .model__name b { font-weight: 800; transition: color .5s var(--ease-out); }
@@ -63,10 +91,11 @@
   padding: 5px 14px; font-size: .8125rem; font-weight: 700; color: var(--stone);
   transition: color .5s var(--ease-out), border-color .5s var(--ease-out);
 }
+.model--soon { cursor: default; }
 
-/* Encendido: hover, foco de teclado, o el panel tocado en mobile */
-.model.is-on .model__img { filter: grayscale(0) brightness(1) drop-shadow(0 28px 36px rgba(0, 0, 0, .55)); transform: scale(1); }
-.model.is-on .model__mark { color: rgba(98, 187, 70, .1); }
+/* Encendido: hover, foco de teclado o pantalla táctil */
+.model.is-on .model__img { filter: grayscale(0) brightness(1) drop-shadow(0 40px 60px rgba(0, 0, 0, .65)); transform: scale(1); }
+.model.is-on .model__mark { color: rgba(98, 187, 70, .14); }
 .model.is-on .model__name { color: var(--bone); }
 .model.is-on .model__name b { color: var(--green); }
 .model.is-on .model__line { color: var(--stone-soft); }
@@ -74,34 +103,50 @@
 .model.is-on .model__cta svg { transform: translateX(3px); }
 .model.is-on .model__soon { color: var(--bone); border-color: var(--stone); }
 
-.model--soon { cursor: default; }
-
-.pick-foot { flex: none; text-align: center; padding: 16px var(--gutter) 20px; font-size: .8125rem; color: var(--stone); border-top: 1px solid var(--rule); }
+.pick-foot {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 4;
+  text-align: center; padding: 12px var(--gutter) 16px; font-size: .8125rem; color: var(--stone);
+}
+.pick-foot .bpb-logo { display: inline-block; height: 2.8em; width: auto; vertical-align: middle; margin: -.5em .35em -.4em; }
 
 /* Sin hover (pantallas táctiles): los dos se ven a color desde el inicio */
 @media (hover: none) {
-  .model .model__img { filter: grayscale(0) brightness(.92) drop-shadow(0 28px 36px rgba(0, 0, 0, .55)); transform: none; }
+  .model .model__img { filter: grayscale(0) brightness(.92) drop-shadow(0 40px 60px rgba(0, 0, 0, .65)); transform: none; }
+  .model .model__mark { color: rgba(98, 187, 70, .1); }
   .model .model__name { color: var(--bone); }
   .model .model__name b { color: var(--green); }
   .model .model__line { color: var(--stone-soft); }
   .model .model__cta { color: var(--green); }
 }
 
-/* Mobile: uno arriba del otro, el render al costado del texto */
+/* Mobile: siguen uno al lado del otro, más abajo, y sangran por el borde inferior como en el hero.
+   Los textos van encima, sobre una sombra más alta. */
 @media (max-width: 820px) {
-  .pick__grid { grid-template-columns: minmax(0, 1fr); grid-auto-rows: minmax(0, 1fr); }
-  .model { flex-direction: row; justify-content: center; align-items: center; gap: 20px; padding: 20px var(--gutter); }
-  .model + .model { border-left: 0; border-top: 1px solid var(--rule); }
-  .model__img { flex: none; height: min(34svh, 300px); }
-  .model__text { justify-items: start; text-align: left; flex: 0 1 15rem; min-width: 0; min-height: 0; }
-  .model__mark { font-size: min(36svh, 70vw); left: 30%; }
+  .pick__title { font-size: clamp(1.75rem, 8vw, 2.5rem); max-width: 12ch; margin-inline: auto; }
+  /* Anclado desde abajo: el equipo ocupa el ancho de su mitad y sobresale por el borde inferior */
+  .model__stage { top: auto; bottom: -4svh; height: auto; }
+  .model { --w: min(calc(50vw - 6px), 28svh); --fs: min(36svh, 40vw); }
+  .model__img { width: var(--w); height: auto; }
+  .model--s1 .model__stage { right: 2px; }
+  .model--s2 .model__stage { left: 2px; }
+  /* La letra se apoya sobre el cabezal: asoma ~la mitad por encima del equipo (alto del render ≈ ancho × 2,9) */
+  .model__mark {
+    font-size: var(--fs);
+    top: max(calc(var(--header-h) + 3svh + 6rem), calc(100% + 4svh - var(--w) * 2.9 - var(--fs) * .46));
+  }
+  .model::after { height: 52%; background: linear-gradient(to top, var(--stage) 22%, rgba(10, 11, 10, .82) 52%, transparent); }
+  /* Anclados por arriba: los dos nombres a la misma altura aunque el texto del S1 sea más largo */
+  .model__text, .model--s1 .model__text, .model--s2 .model__text {
+    left: 10px; right: 10px; top: calc(100% - 14rem); bottom: auto;
+    max-width: none; min-height: 0; justify-items: center; text-align: center;
+  }
+  .model__name { font-size: 1.375rem; }
+  .model__name span { display: block; font-size: .8125rem; font-weight: 600; letter-spacing: 0; }
+  .model__line { font-size: .875rem; }
 }
 
 @media (max-width: 820px) and (max-height: 700px) {
-  .model { padding-block: 12px; }
-  .model__img { height: 25svh; min-height: 0; }
-  .model__name { font-size: 1.5rem; }
-  .model__line { font-size: .9375rem; }
+  .model { --w: min(calc(50vw - 6px), 26svh); }
 }
 
 @media (prefers-reduced-motion: reduce) {
