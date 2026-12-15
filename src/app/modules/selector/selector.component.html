@@ -1,0 +1,16 @@
+<a class="absolute -top-16 left-4 z-[100] rounded-md bg-s1 px-4 py-2.5 font-bold text-stage focus:top-3" appScrollTo="main">{{ 'COMMON.SKIP' | translate }}</a>
+
+<app-pick-header [lang]="lang()" [langItems]="langItems" [homeLink]="homeLink" />
+
+<main class="flex min-h-0 flex-1 flex-col" id="main">
+    <h1 class="px-gutter pt-[clamp(8px,2svh,24px)] text-center text-[clamp(1rem,1.4vw,1.125rem)] font-semibold tracking-[.01em] text-stone-soft">
+        {{ 'SELECTOR_PAGE.TITLE' | translate }}
+    </h1>
+
+    <div class="grid min-h-0 flex-1 auto-rows-[minmax(0,1fr)] grid-cols-1 [&>*+*]:border-t [&>*+*]:border-rule desk:auto-rows-auto desk:grid-cols-2 desk:[&>*+*]:border-t-0 desk:[&>*+*]:border-l">
+        <app-model-panel [config]="s1" />
+        <app-model-panel [config]="s2">
+            <app-notify-form [status]="waitlistStatus()" (submitContact)="onJoinWaitlist($event)" />
+        </app-model-panel>
+    </div>
+</main>

@@ -1,0 +1,16 @@
+<header id="top"
+    class="fixed inset-x-0 top-0 z-50 h-header border-b bg-stage/[.88] transition-colors duration-300 supports-[backdrop-filter]:bg-stage/[.72] supports-[backdrop-filter]:backdrop-blur-[14px] supports-[backdrop-filter]:backdrop-saturate-[1.2]"
+    [class]="scrolled() ? 'border-rule' : 'border-transparent'">
+    <div class="mx-auto flex h-full w-full max-w-wrap items-center justify-between gap-6 px-gutter">
+        <a appScrollTo="top" [attr.aria-label]="'COMMON.HOME_ARIA' | translate">
+            <app-logo type="wordmark" class="w-[132px] desk:w-[200px]" />
+        </a>
+        <nav class="flex items-center gap-2.5 text-[.9375rem] font-semibold desk:gap-7" [attr.aria-label]="'NAVBAR_COMP.ARIA' | translate">
+            @for (link of links; track link.section) {
+                <a class="hidden text-stone-soft no-underline hover:text-bone desk:inline" [appScrollTo]="link.section">{{ link.key | translate }}</a>
+            }
+            <app-lang-switch [current]="lang" [items]="langItems" />
+            <app-button-pill [config]="{ label: ctaLabel, size: 'small', section: 'contacto', hideIconOnMobile: true }" />
+        </nav>
+    </div>
+</header>

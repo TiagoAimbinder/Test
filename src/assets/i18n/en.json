@@ -1,0 +1,249 @@
+{
+  "SEO": {
+    "SELECTOR": {
+      "TITLE": "Simpliseedty · Choose your seed meter | BPB Group",
+      "DESCRIPTION": "Simpliseedty precision seed meters by BPB Group. Choose your model: S1 or S2."
+    },
+    "S1": {
+      "TITLE": "Simpliseedty S1 · Precision seed meter | BPB Group",
+      "DESCRIPTION": "Simpliseedty S1: precision seed meter with positive air pressure, a patented disc-to-belt transition, standard belt and ISOBUS. For corn, soybean and peanut. Developed in Argentina by BPB Group."
+    }
+  },
+  "COMMON": {
+    "SKIP": "Skip to content",
+    "LANG_LABEL": "Language",
+    "BRAND_BY": "a brand of",
+    "BRAND_ARIA": "Simpliseedty, a BPB Group brand",
+    "HOME_ARIA": "Simpliseedty, home"
+  },
+  "NAVBAR_COMP": {
+    "ARIA": "Main",
+    "LINKS": {
+      "PRODUCT": "The S1",
+      "SPECS": "Spec sheet",
+      "VIDEO": "Video",
+      "CONTACT": "Contact"
+    },
+    "CTA": "Contact us"
+  },
+  "SELECTOR_PAGE": {
+    "TITLE": "Choose your Simpliseedty",
+    "S1": {
+      "LINE": "From the disc to the bottom of the furrow.",
+      "CTA": "See the S1"
+    },
+    "S2": {
+      "LINE": "Coming soon."
+    }
+  },
+  "NOTIFY_COMP": {
+    "OPEN": "Notify me when it launches",
+    "LABEL": "Your email or phone",
+    "SEND": "Send",
+    "EMPTY": "Enter your email or phone.",
+    "BAD": "That doesn’t look like a valid email or phone.",
+    "SENDING": "Sending…",
+    "OK": "Done. We’ll let you know when the S2 launches.",
+    "ERROR": "It couldn’t be sent. Please try again in a moment."
+  },
+  "S1_PAGE": {
+    "HERO": {
+      "TITLE": "From the disc to the bottom of the furrow.",
+      "SUB_AFTER": ", the precision seed meter developed in Argentina.",
+      "IMG_ALT": "Simpliseedty S1 seed meter, front view: green head with seed and air inlets, graphite seed tube and steel tip.",
+      "NOTES_ARIA": "S1 features",
+      "NOTES": {
+        "DISC": {
+          "VALUE": "36 slots",
+          "TEXT": "High-singulation disc"
+        },
+        "PATENT": {
+          "VALUE": "Patented",
+          "TEXT": "Disc-to-belt transition"
+        },
+        "BELT": {
+          "VALUE": "64 slots",
+          "TEXT": "Belt included as standard"
+        },
+        "ISOBUS": {
+          "VALUE": "ISOBUS",
+          "TEXT": "Works with your monitor"
+        }
+      },
+      "CTA": "Ask about the S1",
+      "HOW": "See how it works",
+      "LEDE": "Positive air pressure and one electric motor per row. For corn, soybean and peanut."
+    },
+    "MECH": {
+      "TITLE": "One seed's path through the S1.",
+      "TEXT": "From the moment it enters the head until it reaches the bottom of the furrow, every stage is designed for even planting, plant by plant.",
+      "PICKER_ARIA": "Choose an S1 view",
+      "VIEWS": {
+        "SUPERIOR": {
+          "LABEL": "Top",
+          "ALT": "S1 from above: seed inlet and air inlet.",
+          "TITLE": "Seed in, air in.",
+          "TEXT": "The S1 runs on positive air pressure with low air consumption: the air works in your favor without overloading the planter."
+        },
+        "FRENTE": {
+          "LABEL": "Front",
+          "ALT": "S1 front view: the green head that houses the disc.",
+          "TITLE": "High singulation: one seed per slot.",
+          "TEXT": "The 36-slot disc holds a single seed in each slot and returns the rest. The result is even distribution, plant by plant."
+        },
+        "MOTOR": {
+          "LABEL": "Motor",
+          "ALT": "S1 rear three-quarter view with the electric motor visible.",
+          "TITLE": "From the disc to the belt.",
+          "TEXT": "The disc-to-belt transition is a BPB patented development: perfect synchronization at any speed and in any planting condition, all driven by a single electric motor per row."
+        },
+        "PERFIL": {
+          "LABEL": "Profile",
+          "ALT": "S1 in profile: head and seed tube down to the tip.",
+          "TITLE": "Standard belt, all the way to the bottom of the furrow.",
+          "TEXT": "The 64-slot belt comes included. The seed travels contained, sensed and controlled, and is delivered to the bottom of the furrow without vibration or bounce."
+        },
+        "TRASERA": {
+          "LABEL": "Back",
+          "ALT": "S1 seen from the back.",
+          "TITLE": "Leading electronics and ISOBUS.",
+          "TEXT": "Electronics from leading suppliers and ISOBUS compatibility: the S1 works with the monitor you already use, with row-by-row shut-off, automatic section control, variable-rate prescriptions, curve compensation and seed-by-seed monitoring."
+        },
+        "TRES_CUARTOS": {
+          "LABEL": "Three-quarter",
+          "ALT": "S1 left three-quarter view.",
+          "TITLE": "Your planter, the one you already have.",
+          "TEXT": "The S1 adapts to any planter and planting condition, for corn, soybean and peanut. Easy to use, quick to calibrate and designed for low maintenance."
+        }
+      }
+    },
+    "SPECS": {
+      "TITLE": "S1 spec sheet.",
+      "TEXT": "The data you need to evaluate integration on your planter or your production line.",
+      "CTA": "Request technical information",
+      "PLAQUE_SMALL": "Spec sheet",
+      "ROWS": {
+        "AIR_FLOW": {
+          "LABEL": "Air flow",
+          "VALUE": "190–210 m³/h"
+        },
+        "AIR_PRESSURE": {
+          "LABEL": "Air pressure",
+          "VALUE": "10–30 mbar, positive"
+        },
+        "CROPS": {
+          "LABEL": "Crops",
+          "VALUE": "Corn, soybean, peanut"
+        },
+        "DISC_SLOTS": {
+          "LABEL": "Slots per disc",
+          "VALUE": "36"
+        },
+        "BELT_SLOTS": {
+          "LABEL": "Belt slots",
+          "VALUE": "64, standard"
+        },
+        "SYSTEM": {
+          "LABEL": "Disc-to-belt system",
+          "VALUE": "BPB patented transition"
+        },
+        "DRIVE": {
+          "LABEL": "Drive",
+          "VALUE": "One electric motor per row"
+        },
+        "MOTOR": {
+          "LABEL": "Motor",
+          "VALUE": "DOGA 311 · max. 2.05 A at 24 V"
+        },
+        "WEIGHT": {
+          "LABEL": "Net weight (with motor)",
+          "VALUE": "7.32 kg"
+        },
+        "STRIKE": {
+          "LABEL": "Strike-off adjustment",
+          "VALUE": "Progressive"
+        },
+        "GATE": {
+          "LABEL": "Gate adjustment",
+          "VALUE": "3 fixed points + intermediate"
+        },
+        "CONNECTIVITY": {
+          "LABEL": "Connectivity",
+          "VALUE": "ISOBUS"
+        },
+        "SPEED": {
+          "LABEL": "Planting speed",
+          "VALUE": "Up to 18 km/h"
+        },
+        "SIZE": {
+          "LABEL": "Dimensions",
+          "VALUE": "38 × 162 cm"
+        }
+      }
+    },
+    "FILM": {
+      "TITLE": "Simpliseedty on video.",
+      "TEXT": "The Simpliseedty institutional film, with sound: press play when you are ready.",
+      "ARIA": "Simpliseedty institutional video"
+    },
+    "GROUP": {
+      "TITLE": "Developed in Argentina by BPB Group.",
+      "TEXT": "The S1 is developed in Villa María, Córdoba, Argentina, within the industrial group that has manufactured bearings and components for agricultural machinery for more than 30 years.",
+      "FACTS": {
+        "SINCE": {
+          "LABEL": "Track record",
+          "VALUE": "Since 1991"
+        },
+        "QUALITY": {
+          "LABEL": "Quality",
+          "VALUE": "ISO 9001"
+        },
+        "PATENTS": {
+          "LABEL": "In-house R&D",
+          "VALUE": "25+ patents"
+        },
+        "HQ": {
+          "LABEL": "Headquarters",
+          "VALUE": "Villa María, ARG"
+        }
+      }
+    },
+    "CONTACT": {
+      "TITLE": "Ask about the S1.",
+      "TEXT": "Tell us which planter you use or what you need to integrate, and we will get back to you.",
+      "CHANNELS": {
+        "WHATSAPP": "WhatsApp",
+        "PHONE": "Phone",
+        "PHONE_VALUE": "+54 353 464-8100",
+        "ADDRESS": "Address",
+        "ADDRESS_VALUE": "Av. Cnel. Larrabure 2250, Villa María, Argentina"
+      }
+    }
+  },
+  "CONTACT_FORM": {
+    "NAME": "Name",
+    "PHONE": "Phone",
+    "PHONE_PH": "Include country and area code",
+    "EMAIL": "E-mail",
+    "MESSAGE": "Message",
+    "MESSAGE_PH": "E.g.: I have a 16-row planter and want to know if the S1 fits.",
+    "SUBMIT": "Send inquiry",
+    "SENDING": "Sending…",
+    "ERRORS": {
+      "REQUIRED": "Please fill in this field.",
+      "EMAIL": "Check the e-mail address: something is missing (for example, the @).",
+      "TEL": "Enter a phone number with at least 6 digits."
+    },
+    "OK": "We received your inquiry. We will get in touch shortly.",
+    "ERROR": "We could not send your inquiry. Your details are still here: try again or message us on WhatsApp at +54 9 353 417-9774."
+  },
+  "FOOTER_COMP": {
+    "ABOUT": "Simpliseedty S1, precision seed meter. Simplify your planting. A BPB Group brand.",
+    "BRANDS": "Brands",
+    "CONTACT": "Contact",
+    "PHONE_VALUE": "+54 353 464-8100",
+    "COUNTRY": "Villa María, Córdoba, Argentina",
+    "RIGHTS": "©2026 BPB Group · Simpliseedty. All rights reserved.",
+    "TOP": "Back to top"
+  }
+}

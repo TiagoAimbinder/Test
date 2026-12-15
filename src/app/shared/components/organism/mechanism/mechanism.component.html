@@ -1,0 +1,55 @@
+<section #section class="border-t border-rule py-[clamp(80px,12vw,160px)]" id="producto" aria-labelledby="mech-title">
+    <div class="mx-auto w-full max-w-wrap px-gutter">
+        <app-section-head class="mb-[clamp(40px,6vw,72px)]" titleId="mech-title"
+            [title]="'S1_PAGE.MECH.TITLE' | translate" [text]="'S1_PAGE.MECH.TEXT' | translate" />
+
+        <div class="grid grid-cols-1 desk:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] desk:gap-[clamp(32px,5vw,80px)]">
+            <!-- Mobile: el escenario queda fijo arriba mientras se leen los puntos -->
+            <div #stageCol class="sticky top-header z-3 border-b border-rule bg-stage desk:relative desk:top-auto desk:z-auto desk:border-b-0 desk:bg-transparent">
+                <div class="flex h-[43svh] flex-col desk:sticky desk:top-header desk:h-[calc(100svh-var(--header-h))]">
+                    <div class="relative isolate min-h-0 flex-1">
+                        <span class="absolute inset-x-0 bottom-0 -z-2 h-[18%] border-t border-rule bg-linear-to-b from-graphite to-stage" aria-hidden="true"></span>
+                        <div class="absolute inset-x-0 top-6 bottom-[7%] z-1">
+                            @for (step of steps; track step.view) {
+                                <img [src]="step.img.src" [width]="step.img.width" [height]="step.img.height"
+                                    [alt]="('S1_PAGE.MECH.VIEWS.' + step.key + '.ALT') | translate" [attr.loading]="eager() ? 'eager' : 'lazy'"
+                                    class="absolute bottom-0 left-1/2 max-w-full -translate-x-1/2 object-contain object-bottom drop-shadow-product transition-[opacity,scale] duration-700 ease-out motion-reduce:transition-none"
+                                    [class]="(step.wide ? 'h-auto max-h-[70%] w-[92%]' : 'h-full w-auto') + (step.view === active() ? ' scale-100 opacity-100' : ' scale-[.97] opacity-0')">
+                            }
+                        </div>
+                    </div>
+
+                    <!-- Las seis vistas a la vista: en mobile en dos filas de tres, sin scroll lateral -->
+                    <div class="grid grid-cols-3 gap-1.5 pt-2 pb-3 desk:flex desk:flex-wrap desk:justify-center desk:gap-1 desk:pt-4 desk:pb-6"
+                        role="group" [attr.aria-label]="'S1_PAGE.MECH.PICKER_ARIA' | translate">
+                        @for (step of steps; track step.view; let i = $index) {
+                            <button type="button" [attr.aria-pressed]="step.view === active()" (click)="onPick(i)"
+                                class="min-h-9 cursor-pointer whitespace-nowrap rounded-full border px-1.5 text-[.8125rem] font-semibold leading-none transition-colors duration-200 max-[359px]:px-0.5 max-[359px]:text-xs desk:px-3.5 desk:text-[.875rem]"
+                                [class]="step.view === active() ? 'border-bone bg-bone text-stage' : 'border-rule bg-transparent text-stone-soft hover:border-rule-strong hover:text-bone'">
+                                {{ ('S1_PAGE.MECH.VIEWS.' + step.key + '.LABEL') | translate }}
+                            </button>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <ol class="pb-[22svh]">
+                @for (step of steps; track step.view) {
+                    <li #point class="flex flex-col justify-center py-12 desk:min-h-[72svh] desk:py-10 desk:first:min-h-[56svh]">
+                        <h3 #pointTitle class="max-w-[18ch] text-[clamp(1.75rem,2.8vw,2.5rem)] font-extrabold leading-[1.08] transition-colors duration-500 ease-out"
+                            [class]="step.view === active() ? 'text-bone' : 'text-stone'">
+                            {{ ('S1_PAGE.MECH.VIEWS.' + step.key + '.TITLE') | translate }}
+                            @if (step.patented) { <app-tag [label]="patentedLabel" [accent]="true" /> }
+                        </h3>
+                        <p class="mt-4 max-w-[42ch] text-[1.125rem] text-stone-soft">{{ ('S1_PAGE.MECH.VIEWS.' + step.key + '.TEXT') | translate }}</p>
+                        @if (step.figure) {
+                            <p class="mt-6 text-[clamp(3rem,6vw,5.5rem)] font-extrabold leading-[.9] tracking-[-.04em] text-bone tabular-nums">
+                                {{ step.figure.value }}<span class="ml-[.15em] text-[.4em] tracking-[-.01em] text-stone">{{ step.figure.unit }}</span>
+                            </p>
+                        }
+                    </li>
+                }
+            </ol>
+        </div>
+    </div>
+</section>

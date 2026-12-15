@@ -1,0 +1,14 @@
+<a class="absolute -top-16 left-4 z-[100] rounded-md bg-s1 px-4 py-2.5 font-bold text-stage focus:top-3" appScrollTo="main">{{ 'COMMON.SKIP' | translate }}</a>
+
+<app-navbar [lang]="lang()" [langItems]="langItems" [links]="nav" [ctaLabel]="'NAVBAR_COMP.CTA' | translate" />
+
+<main id="main">
+    <app-hero [notes]="notes" />
+    <app-mechanism [steps]="steps" [patentedLabel]="'S1_PAGE.HERO.NOTES.PATENT.VALUE' | translate" />
+    <app-specs [rows]="specRows" />
+    <app-film [src]="video" [poster]="poster" />
+    <app-group-facts [facts]="facts" />
+    <app-contact [status]="contactStatus()" (submitForm)="onContact($event)" />
+</main>
+
+<app-footer [lang]="lang()" [links]="footerLinks" />

@@ -1,0 +1,40 @@
+<ng-template #body>
+    <canvas appSeedField [active]="on()" [intensity]="intensity()" class="pointer-events-none absolute inset-0 -z-2 size-full" aria-hidden="true"></canvas>
+
+    <span aria-hidden="true"
+        class="pointer-events-none absolute top-[46%] left-[30%] -z-3 -translate-x-1/2 -translate-y-1/2 select-none text-[min(36svh,70vw)] font-extrabold leading-[.8] tracking-[-.06em] text-bone/[.035] transition-colors duration-700 ease-out group-data-[on=true]:text-s1/10 desk:left-1/2 desk:text-[min(58svh,30vw)]">{{ config.model }}</span>
+
+    <img [src]="config.img.src" [width]="config.img.width" [height]="config.img.height" [alt]="config.img.alt"
+        class="h-[min(34svh,300px)] w-auto max-w-full flex-none origin-[50%_90%] scale-95 object-contain drop-shadow-product transition-[scale] duration-900 ease-out group-data-[on=true]:scale-100 touch:scale-100 motion-reduce:scale-100 desk:h-[min(52svh,600px,calc(100svh-390px))] desk:min-h-[180px] max-desk:[@media(max-height:700px)]:h-[25svh] max-desk:[@media(max-height:700px)]:min-h-0">
+
+    <!-- Alto mínimo en desktop: los dos nombres quedan a la misma altura aunque el texto debajo cambie -->
+    <div class="grid min-w-0 flex-[0_1_15rem] content-start justify-items-start gap-1.5 text-left desk:min-h-[9.5rem] desk:flex-none desk:justify-items-center desk:text-center">
+        <span class="text-[clamp(1.75rem,3.2vw,2.75rem)] font-extrabold leading-[1.05] tracking-[-.02em] text-stone transition-colors duration-500 ease-out group-data-[on=true]:text-bone touch:text-bone max-desk:[@media(max-height:700px)]:text-[1.5rem]">
+            Simpliseedty <b class="font-extrabold transition-colors duration-500 ease-out group-data-[on=true]:text-s1 touch:text-s1">{{ config.model }}</b>
+        </span>
+        <span class="text-[1.0625rem] text-stone transition-colors duration-500 ease-out group-data-[on=true]:text-stone-soft touch:text-stone-soft max-desk:[@media(max-height:700px)]:text-[.9375rem]">{{ config.line }}</span>
+
+        @if (config.cta) {
+            <span class="mt-2.5 inline-flex items-center gap-2 border-b border-current pb-0.5 text-[.9375rem] font-bold text-stone transition-colors duration-500 ease-out group-data-[on=true]:text-s1 touch:text-s1">
+                {{ config.cta }}
+                <app-icon name="arrow-right" class="size-4 transition-transform duration-300 ease-out group-data-[on=true]:translate-x-[3px]" />
+            </span>
+        }
+
+        <div class="contents text-stone transition-colors duration-500 ease-out group-data-[on=true]:text-s1 touch:text-s1">
+            <ng-content />
+        </div>
+    </div>
+</ng-template>
+
+@if (config.link) {
+    <a [class]="panelClasses" [routerLink]="config.link" [attr.data-on]="on()"
+        (mouseenter)="onEnter()" (mouseleave)="onLeave()" (focusin)="onFocusIn()" (focusout)="onFocusOut($event)">
+        <ng-container *ngTemplateOutlet="body" />
+    </a>
+} @else {
+    <div [class]="panelClasses + ' cursor-default'" [attr.data-on]="on()"
+        (mouseenter)="onEnter()" (mouseleave)="onLeave()" (focusin)="onFocusIn()" (focusout)="onFocusOut($event)">
+        <ng-container *ngTemplateOutlet="body" />
+    </div>
+}

@@ -1,0 +1,51 @@
+<section class="border-t border-rule py-[clamp(80px,12vw,160px)]" id="contacto" aria-labelledby="contact-title">
+    <div class="mx-auto grid w-full max-w-wrap grid-cols-1 gap-[clamp(32px,6vw,96px)] px-gutter desk:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+        <div>
+            <app-section-head class="mb-[clamp(40px,6vw,72px)]" titleId="contact-title" [title]="'S1_PAGE.CONTACT.TITLE' | translate" [text]="'S1_PAGE.CONTACT.TEXT' | translate" />
+            <div class="mt-9 grid border-t border-rule-strong">
+                <a class="group flex items-center justify-between gap-4 border-b border-rule py-[18px] no-underline" href="https://wa.me/5493534179774" rel="noopener">
+                    <span class="text-stone">{{ 'S1_PAGE.CONTACT.CHANNELS.WHATSAPP' | translate }}</span>
+                    <span class="font-bold tabular-nums group-hover:text-s1">+54 9 353 417-9774</span>
+                </a>
+                <a class="group flex items-center justify-between gap-4 border-b border-rule py-[18px] no-underline" href="tel:+543534648100">
+                    <span class="text-stone">{{ 'S1_PAGE.CONTACT.CHANNELS.PHONE' | translate }}</span>
+                    <span class="font-bold tabular-nums group-hover:text-s1">{{ 'S1_PAGE.CONTACT.CHANNELS.PHONE_VALUE' | translate }}</span>
+                </a>
+                <p class="flex items-center justify-between gap-4 border-b border-rule py-[18px]">
+                    <span class="text-stone">{{ 'S1_PAGE.CONTACT.CHANNELS.ADDRESS' | translate }}</span>
+                    <span class="text-right font-bold">{{ 'S1_PAGE.CONTACT.CHANNELS.ADDRESS_VALUE' | translate }}</span>
+                </p>
+            </div>
+        </div>
+
+        <form class="grid grid-cols-1 gap-5 desk:grid-cols-2" novalidate [formGroup]="form" (ngSubmit)="onSubmit()">
+            @for (field of fields; track field.name) {
+                <div class="grid content-start gap-2" [class]="field.full ? 'desk:col-span-2' : ''">
+                    <label class="text-[.9375rem] font-semibold text-bone" [for]="field.name">{{ field.label | translate }}</label>
+                    @if (field.type === 'textarea') {
+                        <textarea [id]="field.name" [formControlName]="field.name" rows="5" required
+                            class="min-h-40 w-full resize-y rounded-md border bg-graphite px-4 py-3.5 text-[1rem] font-medium leading-[1.4] text-bone transition-colors duration-200 placeholder:text-stone-soft hover:border-[#4d514d] focus:border-s1 focus:bg-[#181a18] focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-s1"
+                            [class]="errorOf(field.name) ? 'border-danger' : 'border-rule-strong'"
+                            [placeholder]="field.placeholder ? (field.placeholder | translate) : ''"
+                            [attr.aria-invalid]="errorOf(field.name) ? 'true' : null" [attr.aria-describedby]="field.name + '-error'"
+                            (blur)="onBlur(field.name)"></textarea>
+                    } @else {
+                        <input [id]="field.name" [formControlName]="field.name" [type]="field.type" [attr.autocomplete]="field.autocomplete" required
+                            [attr.inputmode]="field.type === 'tel' ? 'tel' : null"
+                            class="w-full rounded-md border bg-graphite px-4 py-3.5 text-[1rem] font-medium leading-[1.4] text-bone transition-colors duration-200 placeholder:text-stone-soft hover:border-[#4d514d] focus:border-s1 focus:bg-[#181a18] focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-s1"
+                            [class]="errorOf(field.name) ? 'border-danger' : 'border-rule-strong'"
+                            [placeholder]="field.placeholder ? (field.placeholder | translate) : ''"
+                            [attr.aria-invalid]="errorOf(field.name) ? 'true' : null" [attr.aria-describedby]="field.name + '-error'"
+                            (blur)="onBlur(field.name)">
+                    }
+                    <p class="text-[.875rem] text-danger empty:hidden" [id]="field.name + '-error'">@if (errorOf(field.name); as error) { {{ error | translate }} }</p>
+                </div>
+            }
+
+            <div class="mt-1 flex flex-wrap items-center gap-x-6 gap-y-4 desk:col-span-2">
+                <app-button-pill [config]="{ label: (status === 'sending' ? 'CONTACT_FORM.SENDING' : 'CONTACT_FORM.SUBMIT') | translate, typebutton: 'submit', disabled: status === 'sending' }" />
+                <p class="text-[1rem] empty:hidden" [class]="status === 'ok' ? 'text-s1' : 'text-danger'" role="status" aria-live="polite">@if (status === 'ok' || status === 'error') { <span class="animate-[fade-in_.25s_ease-out]">{{ (status === 'ok' ? 'CONTACT_FORM.OK' : 'CONTACT_FORM.ERROR') | translate }}</span> }</p>
+            </div>
+        </form>
+    </div>
+</section>

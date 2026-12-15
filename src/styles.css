@@ -1,0 +1,79 @@
+/* Tailwind CSS v4 Custom Configuration */
+@import 'tailwindcss';
+@config "../tailwind.config.js";
+
+/* Pantallas táctiles: sin hover, lo que se enciende al pasar el mouse se ve encendido de entrada */
+@custom-variant touch (@media (hover: none));
+
+/* ===========================================
+  Variables del sitio
+=========================================== */
+:root {
+   --header-h: 64px;
+   --gutter: clamp(16px, 4vw, 64px);
+   color-scheme: dark;
+   accent-color: #62bb46;
+}
+
+@media (min-width: 821px) {
+   :root { --header-h: 72px; }
+}
+
+/* ===========================================
+  Base
+=========================================== */
+@layer base {
+   html {
+      scroll-behavior: smooth;
+      scroll-padding-top: var(--header-h);
+      scrollbar-color: #3a3d3a #0a0b0a;
+   }
+
+   body {
+      @apply bg-stage font-sans text-bone antialiased;
+      font-size: 1.0625rem;
+      line-height: 1.55;
+      caret-color: #62bb46;
+   }
+
+   h1, h2, h3 { text-wrap: balance; letter-spacing: -.02em; }
+   p { text-wrap: pretty; }
+
+   a { text-underline-offset: .2em; text-decoration-thickness: 1px; }
+
+   :focus-visible { outline: 2px solid #62bb46; outline-offset: 3px; border-radius: 4px; }
+
+   ::selection { background: #62bb46; color: #0a0b0a; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   html { scroll-behavior: auto; }
+}
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #0a0b0a; }
+::-webkit-scrollbar-thumb { background: #3a3d3a; border-radius: 10px; border: 2px solid #0a0b0a; }
+
+/* ===========================================
+  Animaciones compartidas
+=========================================== */
+@keyframes s1-settle {
+   from { opacity: 0; transform: translateY(5svh) scale(.985); }
+   to { opacity: 1; transform: none; }
+}
+
+@keyframes mark-rise {
+   from { opacity: 0; clip-path: inset(100% 0 0 0); transform: translateY(3svh); }
+   to { opacity: 1; clip-path: inset(0 0 0 0); transform: none; }
+}
+
+@keyframes fade-in {
+   from { opacity: 0; }
+   to { opacity: 1; }
+}
+
+@keyframes open-x {
+   from { clip-path: inset(0 50% 0 50%); opacity: 0; }
+   to { clip-path: inset(0 0 0 0); opacity: 1; }
+}
+

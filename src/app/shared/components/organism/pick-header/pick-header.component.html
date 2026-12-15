@@ -1,0 +1,10 @@
+<!-- El margen negativo saca la línea divisoria fuera de la caja cuando el grupo baja de renglón, y el overflow la oculta -->
+<a class="flex min-w-0 flex-wrap items-center gap-x-[19px] gap-y-[7px] overflow-hidden no-underline desk:gap-x-[29px] desk:gap-y-1.5"
+    [routerLink]="homeLink" [attr.aria-label]="'COMMON.BRAND_ARIA' | translate">
+    <app-logo type="wordmark" class="w-[120px] desk:w-[200px]" />
+    <span class="-ml-2.5 flex items-center gap-[7px] border-l border-rule-strong pl-[9px] desk:-ml-[15px] desk:gap-3.5 desk:pl-3.5">
+        <span class="whitespace-nowrap text-[.6875rem] font-medium text-stone desk:text-[.8125rem]" aria-hidden="true">{{ 'COMMON.BRAND_BY' | translate }}</span>
+        <app-logo type="bpb" class="h-3.5 desk:h-[22px]" />
+    </span>
+</a>
+<app-lang-switch [current]="lang" [items]="langItems" />

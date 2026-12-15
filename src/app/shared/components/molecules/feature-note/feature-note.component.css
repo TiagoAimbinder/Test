@@ -1,0 +1,48 @@
+/* Mobile: dato con regla arriba y el punto sobre la regla */
+:host {
+  --gap: 20px;                        /* aire entre el producto y el punto */
+  --reach: clamp(56px, 7vw, 128px);   /* largo de la línea guía */
+  position: relative; display: grid; gap: 4px;
+  padding-top: 14px; border-top: 1px solid rgb(237 237 230 / .45);
+}
+strong { font-size: 1.125rem; line-height: 1.1; font-weight: 800; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+span { font-size: .875rem; line-height: 1.35; color: #a9aca3; }
+:host::before {
+  content: ""; position: absolute; top: -5px; left: 0; width: 9px; height: 9px; border-radius: 50%;
+  background: #62bb46; box-shadow: 0 0 0 4px rgb(98 187 70 / .22);
+}
+
+/* Desktop: a los costados del render, con línea guía hacia el producto */
+@media (min-width: 821px) {
+  :host {
+    position: absolute; z-index: 2; top: var(--top); width: max-content; max-width: 15rem;
+    padding-top: 0; border-top: 0; text-align: right; right: calc(100% + var(--gap) + var(--reach) + 16px);
+  }
+  :host(.is-r) { text-align: left; right: auto; left: calc(100% + var(--gap) + var(--reach) + 16px); }
+  strong { font-size: 1.5rem; }
+  span { font-size: .9375rem; }
+  :host::before { top: calc(.8rem - 4px); left: calc(100% + 12px + var(--reach)); }
+  :host(.is-r)::before { left: auto; right: calc(100% + 12px + var(--reach)); }
+  :host::after {
+    content: ""; position: absolute; top: .8rem; left: calc(100% + 16px); width: var(--reach); height: 1px;
+    background: rgb(237 237 230 / .45); transform-origin: right center;
+  }
+  :host(.is-r)::after { left: auto; right: calc(100% + 16px); transform-origin: left center; }
+}
+@media (min-width: 821px) and (max-width: 1100px) {
+  :host { --reach: 40px; max-width: 12rem; }
+  strong { font-size: 1.25rem; }
+}
+
+/* Entrada: primero el punto, después la línea y por último el dato */
+@media (prefers-reduced-motion: no-preference) {
+  strong, span { animation: note-fade .4s cubic-bezier(.16, 1, .3, 1) calc(var(--d) + .38s) both; }
+  :host::before { animation: note-dot .35s cubic-bezier(.16, 1, .3, 1) var(--d) both; }
+  :host::after { animation: note-line .5s cubic-bezier(.16, 1, .3, 1) calc(var(--d) + .12s) both; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :host { animation: note-fade .3s ease-out .2s both; }
+}
+@keyframes note-dot { from { opacity: 0; transform: scale(0); } to { opacity: 1; transform: scale(1); } }
+@keyframes note-line { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes note-fade { from { opacity: 0; } to { opacity: 1; } }

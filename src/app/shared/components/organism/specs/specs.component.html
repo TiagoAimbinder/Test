@@ -1,0 +1,32 @@
+<section class="border-t border-rule py-[clamp(80px,12vw,160px)]" id="especificaciones" aria-labelledby="specs-title">
+    <div class="mx-auto w-full max-w-wrap px-gutter">
+        <div class="mb-[clamp(40px,6vw,72px)] flex flex-wrap items-end justify-between gap-x-12 gap-y-6">
+            <app-section-head titleId="specs-title" [title]="'S1_PAGE.SPECS.TITLE' | translate" [text]="'S1_PAGE.SPECS.TEXT' | translate" />
+            <app-button-pill [config]="{ label: 'S1_PAGE.SPECS.CTA' | translate, section: 'contacto' }" />
+        </div>
+
+        <div class="grid grid-cols-1 gap-[clamp(32px,6vw,96px)] desk:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+            <div class="relative h-[70svh] min-h-[440px] desk:sticky desk:top-[calc(var(--header-h)+32px)] desk:h-[min(calc(100svh-var(--header-h)-64px),860px)] desk:min-h-[520px] desk:self-start" aria-hidden="true">
+                <div class="absolute inset-0 flex justify-center gap-8">
+                    <img src="assets/img/s1/s1-lateral-derecho.webp" width="505" height="1800" alt="" loading="lazy" class="h-full w-auto drop-shadow-product">
+                    <span class="relative flex h-full items-center border-l border-s1 pl-2.5 text-[1.25rem] font-extrabold text-s1 tabular-nums before:absolute before:top-0 before:-left-1.5 before:w-[11px] before:border-t before:border-s1 after:absolute after:bottom-0 after:-left-1.5 after:w-[11px] after:border-t after:border-s1">162 cm</span>
+                </div>
+            </div>
+
+            <div class="relative z-2">
+                <p class="border-b border-rule-strong pb-3.5 text-[1.125rem] font-extrabold tracking-[-.01em]">
+                    Simpliseedty S1
+                    <small class="mt-1 block text-[.875rem] font-medium tracking-normal text-stone">{{ 'S1_PAGE.SPECS.PLAQUE_SMALL' | translate }}</small>
+                </p>
+                <dl>
+                    @for (row of rows; track row) {
+                        <div class="flex justify-between gap-4 border-b border-rule py-[15px] text-[1.0625rem]">
+                            <dt class="text-stone">{{ ('S1_PAGE.SPECS.ROWS.' + row + '.LABEL') | translate }}</dt>
+                            <dd class="text-right font-semibold tabular-nums">{{ ('S1_PAGE.SPECS.ROWS.' + row + '.VALUE') | translate }}</dd>
+                        </div>
+                    }
+                </dl>
+            </div>
+        </div>
+    </div>
+</section>

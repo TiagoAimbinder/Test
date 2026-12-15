@@ -1,0 +1,249 @@
+{
+  "SEO": {
+    "SELECTOR": {
+      "TITLE": "Simpliseedty · Elegí tu dosificador | BPB Group",
+      "DESCRIPTION": "Simpliseedty, dosificadores de semillas de precisión de BPB Group. Elegí el modelo: S1 o S2."
+    },
+    "S1": {
+      "TITLE": "Simpliseedty S1 · Dosificador de semillas de precisión | BPB Group",
+      "DESCRIPTION": "Simpliseedty S1: dosificador de semillas de precisión con presión de aire positiva, transición disco-correa patentada, correa de serie e ISOBUS. Para maíz, soja y maní. Desarrollado en Argentina por BPB Group."
+    }
+  },
+  "COMMON": {
+    "SKIP": "Saltar al contenido",
+    "LANG_LABEL": "Idioma",
+    "BRAND_BY": "una marca de",
+    "BRAND_ARIA": "Simpliseedty, una marca de BPB Group",
+    "HOME_ARIA": "Simpliseedty, inicio"
+  },
+  "NAVBAR_COMP": {
+    "ARIA": "Principal",
+    "LINKS": {
+      "PRODUCT": "El S1",
+      "SPECS": "Ficha técnica",
+      "VIDEO": "Video",
+      "CONTACT": "Contacto"
+    },
+    "CTA": "Consultar"
+  },
+  "SELECTOR_PAGE": {
+    "TITLE": "Elegí tu Simpliseedty",
+    "S1": {
+      "LINE": "Del disco al fondo del surco.",
+      "CTA": "Ver el S1"
+    },
+    "S2": {
+      "LINE": "Próximamente."
+    }
+  },
+  "NOTIFY_COMP": {
+    "OPEN": "Avisarme cuando salga",
+    "LABEL": "Tu mail o teléfono",
+    "SEND": "Enviar",
+    "EMPTY": "Escribí tu mail o teléfono.",
+    "BAD": "Revisá el dato: no parece un mail ni un teléfono.",
+    "SENDING": "Enviando…",
+    "OK": "Listo. Te avisamos cuando salga el S2.",
+    "ERROR": "No se pudo enviar. Probá de nuevo en un rato."
+  },
+  "S1_PAGE": {
+    "HERO": {
+      "TITLE": "Del disco al fondo del surco.",
+      "SUB_AFTER": ", el dosificador de semillas de precisión desarrollado en Argentina.",
+      "IMG_ALT": "Dosificador Simpliseedty S1 de frente: cabezal verde con entradas de semilla y aire, tubo de descarga grafito y puntera de acero.",
+      "NOTES_ARIA": "Características del S1",
+      "NOTES": {
+        "DISC": {
+          "VALUE": "36 slots",
+          "TEXT": "Disco de alta singulación"
+        },
+        "PATENT": {
+          "VALUE": "Patentado",
+          "TEXT": "Transición disco-correa"
+        },
+        "BELT": {
+          "VALUE": "64 slots",
+          "TEXT": "Correa incluida de serie"
+        },
+        "ISOBUS": {
+          "VALUE": "ISOBUS",
+          "TEXT": "Se integra a tu monitor"
+        }
+      },
+      "CTA": "Consultar por el S1",
+      "HOW": "Ver cómo funciona",
+      "LEDE": "Presión de aire positiva y un motor eléctrico por línea. Para maíz, soja y maní."
+    },
+    "MECH": {
+      "TITLE": "El recorrido de una semilla por el S1.",
+      "TEXT": "Desde que entra al cabezal hasta que toca el fondo del surco, cada etapa está pensada para sembrar parejo, planta por planta.",
+      "PICKER_ARIA": "Elegir vista del S1",
+      "VIEWS": {
+        "SUPERIOR": {
+          "LABEL": "Superior",
+          "ALT": "S1 visto desde arriba: entrada de semilla y entrada de aire.",
+          "TITLE": "Entra la semilla, entra el aire.",
+          "TEXT": "El S1 trabaja con presión de aire positiva y bajo consumo de aire: el aire juega a favor, sin exigir de más al equipo."
+        },
+        "FRENTE": {
+          "LABEL": "Frente",
+          "ALT": "S1 de frente: cabezal verde que aloja el disco.",
+          "TITLE": "Alta singulación: una semilla por slot.",
+          "TEXT": "El disco de 36 slots retiene una sola semilla en cada alojamiento y devuelve el resto. El resultado es una distribución pareja, planta por planta."
+        },
+        "MOTOR": {
+          "LABEL": "Motor",
+          "ALT": "S1 en tres cuartos trasera, con el motor eléctrico a la vista.",
+          "TITLE": "Del disco a la correa.",
+          "TEXT": "La transición disco-correa es un desarrollo patentado por BPB: sincronización perfecta a cualquier velocidad y en cualquier condición de siembra, todo accionado con un solo motor eléctrico por línea."
+        },
+        "PERFIL": {
+          "LABEL": "Perfil",
+          "ALT": "S1 de perfil: cabezal y tubo de descarga hasta la puntera.",
+          "TITLE": "Correa de serie, hasta el fondo del surco.",
+          "TEXT": "La correa de 64 slots viene incluida. La semilla viaja contenida, sensada y controlada, y se entrega al fondo del surco sin vibraciones ni rebotes."
+        },
+        "TRASERA": {
+          "LABEL": "Trasera",
+          "ALT": "S1 visto desde atrás.",
+          "TITLE": "Electrónica líder e ISOBUS.",
+          "TEXT": "Electrónica de empresas líderes del mercado y compatibilidad ISOBUS: el S1 se integra al monitor que ya usás, con corte línea por línea, corte por secciones automático, dosificación variable según prescripción, compensación en curvas y monitoreo semilla por semilla."
+        },
+        "TRES_CUARTOS": {
+          "LABEL": "Tres cuartos",
+          "ALT": "S1 en tres cuartos izquierda.",
+          "TITLE": "Tu sembradora, la que ya tenés.",
+          "TEXT": "El S1 se adapta a cualquier sembradora y condición de siembra, para maíz, soja y maní. Fácil de usar, de calibración ágil y diseñado para bajo mantenimiento."
+        }
+      }
+    },
+    "SPECS": {
+      "TITLE": "Ficha técnica del S1.",
+      "TEXT": "Los datos para evaluar la integración en tu sembradora o en tu línea de fabricación.",
+      "CTA": "Pedir información técnica",
+      "PLAQUE_SMALL": "Ficha técnica",
+      "ROWS": {
+        "AIR_FLOW": {
+          "LABEL": "Caudal de aire",
+          "VALUE": "190–210 m³/h"
+        },
+        "AIR_PRESSURE": {
+          "LABEL": "Presión de aire",
+          "VALUE": "10–30 mbar, positiva"
+        },
+        "CROPS": {
+          "LABEL": "Cultivos",
+          "VALUE": "Maíz, soja, maní"
+        },
+        "DISC_SLOTS": {
+          "LABEL": "Slots por disco",
+          "VALUE": "36"
+        },
+        "BELT_SLOTS": {
+          "LABEL": "Slots de correa",
+          "VALUE": "64, de serie"
+        },
+        "SYSTEM": {
+          "LABEL": "Sistema disco-correa",
+          "VALUE": "Transición patentada por BPB"
+        },
+        "DRIVE": {
+          "LABEL": "Accionamiento",
+          "VALUE": "Un motor eléctrico por línea"
+        },
+        "MOTOR": {
+          "LABEL": "Motor",
+          "VALUE": "DOGA 311 · máx. 2,05 A a 24 V"
+        },
+        "WEIGHT": {
+          "LABEL": "Peso neto (con motor)",
+          "VALUE": "7,32 kg"
+        },
+        "STRIKE": {
+          "LABEL": "Regulación de enrase",
+          "VALUE": "Progresiva"
+        },
+        "GATE": {
+          "LABEL": "Regulación de guillotina",
+          "VALUE": "3 puntos fijos + intermedios"
+        },
+        "CONNECTIVITY": {
+          "LABEL": "Conectividad",
+          "VALUE": "ISOBUS"
+        },
+        "SPEED": {
+          "LABEL": "Velocidad de siembra",
+          "VALUE": "Hasta 18 km/h"
+        },
+        "SIZE": {
+          "LABEL": "Medidas",
+          "VALUE": "38 × 162 cm"
+        }
+      }
+    },
+    "FILM": {
+      "TITLE": "Simpliseedty en video.",
+      "TEXT": "El video institucional de Simpliseedty, con sonido: dale play cuando quieras.",
+      "ARIA": "Video institucional de Simpliseedty"
+    },
+    "GROUP": {
+      "TITLE": "Desarrollado en Argentina por BPB Group.",
+      "TEXT": "El S1 se desarrolla en Villa María, Córdoba, en el grupo industrial que hace más de 30 años fabrica rodamientos y componentes para la maquinaria agrícola argentina.",
+      "FACTS": {
+        "SINCE": {
+          "LABEL": "Trayectoria",
+          "VALUE": "Desde 1991"
+        },
+        "QUALITY": {
+          "LABEL": "Calidad",
+          "VALUE": "ISO 9001"
+        },
+        "PATENTS": {
+          "LABEL": "Desarrollo propio",
+          "VALUE": "+25 patentes"
+        },
+        "HQ": {
+          "LABEL": "Sede",
+          "VALUE": "Villa María, Cba."
+        }
+      }
+    },
+    "CONTACT": {
+      "TITLE": "Consultá por el S1.",
+      "TEXT": "Contanos qué sembradora usás o qué necesitás integrar y te contactamos.",
+      "CHANNELS": {
+        "WHATSAPP": "WhatsApp",
+        "PHONE": "Teléfono",
+        "PHONE_VALUE": "(0353) 464-8100",
+        "ADDRESS": "Dirección",
+        "ADDRESS_VALUE": "Av. Cnel. Larrabure 2250, Villa María"
+      }
+    }
+  },
+  "CONTACT_FORM": {
+    "NAME": "Nombre",
+    "PHONE": "Teléfono",
+    "PHONE_PH": "Con código de área",
+    "EMAIL": "E-mail",
+    "MESSAGE": "Mensaje",
+    "MESSAGE_PH": "Ej.: tengo una sembradora de 16 surcos y quiero saber si el S1 se adapta.",
+    "SUBMIT": "Enviar consulta",
+    "SENDING": "Enviando…",
+    "ERRORS": {
+      "REQUIRED": "Completá este campo.",
+      "EMAIL": "Revisá el e-mail: falta algo (por ejemplo, la @).",
+      "TEL": "Ingresá un teléfono con al menos 6 números."
+    },
+    "OK": "Recibimos tu consulta. Te vamos a contactar a la brevedad.",
+    "ERROR": "No pudimos enviar la consulta. Tus datos siguen cargados: probá de nuevo o escribinos por WhatsApp al +54 9 353 417-9774."
+  },
+  "FOOTER_COMP": {
+    "ABOUT": "Simpliseedty S1, dosificador de semillas de precisión. Simplificá tu siembra. Una marca de BPB Group.",
+    "BRANDS": "Marcas",
+    "CONTACT": "Contacto",
+    "PHONE_VALUE": "(0353) 464-8100",
+    "COUNTRY": "Villa María, Córdoba, Argentina",
+    "RIGHTS": "©2026 BPB Group · Simpliseedty. Todos los derechos reservados.",
+    "TOP": "Volver arriba"
+  }
+}

@@ -1,0 +1,38 @@
+<footer class="border-t border-rule pt-16 pb-8 text-[.9375rem] text-stone-soft">
+    <div class="mx-auto w-full max-w-wrap px-gutter">
+        <div class="grid grid-cols-1 gap-8 desk:grid-cols-2 desk:gap-10 wide:grid-cols-[minmax(0,4fr)_repeat(3,minmax(0,2fr))]">
+            <div>
+                <app-logo type="wordmark" class="w-[132px] desk:w-[200px]" role="img" aria-label="Simpliseedty" />
+                <p class="mt-4 max-w-[32ch]">{{ 'FOOTER_COMP.ABOUT' | translate }}</p>
+            </div>
+            <div>
+                <h2 class="mb-3.5 text-[.9375rem] font-bold tracking-normal text-bone">Simpliseedty</h2>
+                <ul class="grid gap-2.5">
+                    @for (link of links; track link.section) {
+                        <li><a class="no-underline hover:text-s1" [appScrollTo]="link.section">{{ link.key | translate }}</a></li>
+                    }
+                </ul>
+            </div>
+            <div>
+                <h2 class="mb-3.5 text-[.9375rem] font-bold tracking-normal text-bone">{{ 'FOOTER_COMP.BRANDS' | translate }}</h2>
+                <ul class="grid gap-2.5">
+                    @for (brand of brands; track brand.url) {
+                        <li><a class="no-underline hover:text-s1" [href]="brand.url + '/' + lang" rel="noopener">{{ brand.name }}</a></li>
+                    }
+                </ul>
+            </div>
+            <div>
+                <h2 class="mb-3.5 text-[.9375rem] font-bold tracking-normal text-bone">{{ 'FOOTER_COMP.CONTACT' | translate }}</h2>
+                <ul class="grid gap-2.5">
+                    <li><a class="no-underline hover:text-s1" href="https://wa.me/5493534179774" rel="noopener">+54 9 353 417-9774</a></li>
+                    <li><a class="no-underline hover:text-s1" href="tel:+543534648100">{{ 'FOOTER_COMP.PHONE_VALUE' | translate }}</a></li>
+                    <li>Av. Cnel. Larrabure 2250 (X5900)<br>{{ 'FOOTER_COMP.COUNTRY' | translate }}</li>
+                </ul>
+            </div>
+        </div>
+        <div class="mt-14 flex flex-wrap justify-between gap-3 border-t border-rule pt-6 text-[.875rem] text-stone">
+            <span>{{ 'FOOTER_COMP.RIGHTS' | translate }}</span>
+            <a class="no-underline hover:text-s1" appScrollTo="top">{{ 'FOOTER_COMP.TOP' | translate }}</a>
+        </div>
+    </div>
+</footer>

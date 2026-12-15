@@ -1,0 +1,31 @@
+<form class="grid justify-items-start gap-1.5 desk:justify-items-center" novalidate (submit)="onSubmit($event)">
+    @if (!open()) {
+        <button type="button"
+            class="group/cta mt-2.5 inline-flex cursor-pointer items-center gap-2 border-0 border-b border-current bg-transparent p-0 pb-0.5 text-[.9375rem] font-bold text-current transition-colors duration-500 ease-out focus-visible:rounded-xs focus-visible:outline-offset-4"
+            aria-controls="notify-box" [attr.aria-expanded]="open()" (click)="onOpen()">
+            {{ 'NOTIFY_COMP.OPEN' | translate }}
+            <app-icon name="arrow-right" class="size-4 transition-transform duration-300 ease-out group-hover/cta:translate-x-[3px]" />
+        </button>
+    }
+
+    @if (open() && !done()) {
+        <div id="notify-box"
+            class="mt-1 flex w-full animate-[open-x_.5s_cubic-bezier(.16,1,.3,1)] items-center gap-3 border-b transition-colors duration-300 ease-out motion-reduce:animate-none"
+            [class]="message()?.invalid ? 'border-danger-line' : 'border-stone focus-within:border-s1'">
+            <label class="sr-only" for="notify-contact">{{ 'NOTIFY_COMP.LABEL' | translate }}</label>
+            <input #field id="notify-contact" name="contacto" type="text" inputmode="email" autocomplete="email" required
+                class="h-10 min-w-0 flex-1 border-0 bg-transparent p-0 text-[1rem] text-bone outline-none placeholder:text-stone placeholder:opacity-100"
+                [placeholder]="'NOTIFY_COMP.LABEL' | translate" [value]="value"
+                [attr.aria-invalid]="message()?.invalid ? 'true' : null" aria-describedby="notify-status"
+                (input)="onInput(field.value)">
+            <button type="submit"
+                class="flex-none cursor-pointer border-0 bg-transparent py-1.5 text-[.9375rem] font-bold text-s1 transition-colors duration-200 hover:text-s1-hover disabled:cursor-progress disabled:opacity-60 focus-visible:rounded-xs focus-visible:outline-offset-4"
+                [disabled]="status === 'sending'">{{ 'NOTIFY_COMP.SEND' | translate }}</button>
+        </div>
+    }
+
+    <span id="notify-status" role="status" aria-live="polite" class="min-h-[1.25em] text-[.8125rem] leading-tight"
+        [class]="message()?.invalid ? 'text-danger-soft' : done() ? 'font-semibold text-s1' : 'text-stone-soft'">
+        @if (message(); as msg) { {{ msg.key | translate }} }
+    </span>
+</form>
