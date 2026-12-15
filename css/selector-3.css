@@ -1,0 +1,164 @@
+/* Pantalla de entrada, opción 3: "el disco".
+   Dos paneles que se expanden con el hover; detrás de cada equipo, un anillo de ranuras
+   que recorre una luz verde, como una semilla por ranura. Usa los tokens de simpliseedty.css */
+
+.duo-page { height: 100svh; min-height: 560px; overflow: hidden; }
+
+.duo-header {
+  position: absolute; inset: 0 0 auto; z-index: 6;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px; height: var(--header-h);
+}
+.duo-header .lang { font-weight: 600; }
+.duo-header .lang a { text-decoration: none; color: var(--stone-soft); }
+
+.duo { position: relative; display: flex; height: 100%; }
+
+.duo__title {
+  position: absolute; left: 50%; top: calc(var(--header-h) + 8px); z-index: 5; transform: translateX(-50%);
+  white-space: nowrap; pointer-events: none;
+  font-size: 1rem; font-weight: 600; letter-spacing: .01em; color: var(--stone-soft);
+}
+
+/* Paneles: el encendido crece, el otro cede lugar */
+.duo__panel {
+  --ring: min(52svh, 30vw);
+  position: relative; isolation: isolate; overflow: hidden;
+  flex: 1 1 0; min-width: 0;
+  color: inherit; text-decoration: none; background: var(--stage);
+  transition: flex-grow .9s var(--ease-out), background-color .6s var(--ease-out);
+}
+/* Divisoria: corta entre el título y el pie, para no cruzar el título ni el logo */
+.duo__panel + .duo__panel::before {
+  content: ""; position: absolute; left: 0; top: calc(var(--header-h) + 44px); bottom: 40px; z-index: 4;
+  width: 1px; pointer-events: none;
+  background: linear-gradient(to bottom, transparent, var(--rule) 10%, var(--rule) 90%, transparent);
+}
+.duo.has-on .duo__panel.is-on { flex-grow: 1.65; background: #0d0f0d; }
+
+/* Número de orden arriba a la izquierda, con una regla que se estira al encender */
+.duo__index {
+  position: absolute; left: var(--gutter); top: calc(var(--header-h) + 40px); z-index: 3;
+  display: flex; align-items: center; gap: 12px;
+  font-size: .8125rem; font-weight: 700; letter-spacing: .08em; color: var(--stone);
+  font-variant-numeric: tabular-nums; transition: color .5s var(--ease-out);
+}
+.duo__index::after {
+  content: ""; width: 28px; height: 1px; background: currentColor;
+  transition: width .9s var(--ease-out);
+}
+
+/* El anillo de ranuras, centrado en el cabezal (donde está el disco) */
+.duo__ring {
+  position: absolute; left: 50%; top: calc(var(--header-h) + 9svh + 20svh); z-index: -1;
+  width: var(--ring); height: var(--ring); transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.duo__ring svg { display: block; width: 100%; height: 100%; animation: ring-spin 40s linear infinite paused; }
+.duo__ring .track { fill: none; stroke: var(--rule); stroke-width: .25; }
+.duo__ring .slot { fill: var(--rule-strong); }
+.duo__ring .slot { animation: slot-seed 2.4s linear infinite paused; animation-delay: calc(var(--i) * 2.4s / 36); }
+@keyframes ring-spin { to { transform: rotate(360deg); } }
+/* Empieza gris: en pausa (sin hover) ninguna ranura queda encendida */
+@keyframes slot-seed {
+  0% { fill: var(--rule-strong); }
+  3% { fill: var(--green); }
+  32%, 100% { fill: var(--rule-strong); }
+}
+
+/* El equipo: grande, apenas debajo del título, sangra por abajo */
+.duo__img {
+  position: absolute; left: 50%; top: calc(var(--header-h) + 9svh); z-index: 1;
+  height: 100svh; width: auto; max-width: none; pointer-events: none;
+  transform: translateX(-50%) scale(.97); transform-origin: 50% 0;
+  filter: grayscale(1) brightness(.45) drop-shadow(0 40px 60px rgba(0, 0, 0, .65));
+  transition: filter .7s var(--ease-out), transform .9s var(--ease-out);
+}
+
+/* Nombre y acción abajo a la izquierda, sobre una sombra */
+.duo__panel::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 40%; z-index: 2; pointer-events: none;
+  background: linear-gradient(to top, var(--stage) 12%, rgba(10, 11, 10, .8) 45%, transparent);
+}
+.duo__info {
+  position: absolute; left: var(--gutter); right: var(--gutter); bottom: 48px; z-index: 3;
+  display: grid; justify-items: start; gap: 6px;
+}
+.duo__name {
+  font-size: clamp(1.75rem, 3vw, 3rem); font-weight: 800; line-height: 1; letter-spacing: -.02em;
+  color: var(--stone); white-space: nowrap; transition: color .5s var(--ease-out);
+}
+.duo__name b { font-weight: 800; transition: color .5s var(--ease-out); }
+.duo__line { font-size: 1.0625rem; color: var(--stone); transition: color .5s var(--ease-out); }
+.duo__cta {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 10px;
+  font-weight: 700; font-size: .9375rem; color: var(--stone);
+  border-bottom: 1px solid currentColor; padding-bottom: 2px;
+  transition: color .5s var(--ease-out);
+}
+.duo__cta svg { width: 16px; height: 16px; transition: transform .3s var(--ease-out); }
+.duo__soon {
+  margin-top: 10px; border: 1px solid var(--rule-strong); border-radius: 100px;
+  padding: 5px 14px; font-size: .8125rem; font-weight: 700; color: var(--stone);
+  transition: color .5s var(--ease-out), border-color .5s var(--ease-out);
+}
+.duo__panel--soon { cursor: default; }
+
+/* Encendido */
+.duo__panel.is-on .duo__img { filter: grayscale(0) brightness(1) drop-shadow(0 40px 60px rgba(0, 0, 0, .65)); transform: translateX(-50%) scale(1); }
+.duo__panel.is-on .duo__ring svg,
+.duo__panel.is-on .duo__ring .slot { animation-play-state: running; }
+/* Al salir del hover las ranuras vuelven a gris (si no, quedan congeladas en verde) */
+.duo__panel:not(.is-on) .duo__ring .slot { animation: none; }
+.duo__panel.is-on .duo__ring .track { stroke: var(--rule-strong); }
+.duo__panel.is-on .duo__index { color: var(--green); }
+.duo__panel.is-on .duo__index::after { width: 72px; }
+.duo__panel.is-on .duo__name { color: var(--bone); }
+.duo__panel.is-on .duo__name b { color: var(--green); }
+.duo__panel.is-on .duo__line { color: var(--stone-soft); }
+.duo__panel.is-on .duo__cta { color: var(--green); }
+.duo__panel.is-on .duo__cta svg { transform: translateX(3px); }
+.duo__panel.is-on .duo__soon { color: var(--bone); border-color: var(--stone); }
+
+/* Marca en el header: Simpliseedty, una marca de BPB Group */
+.duo-brand { display: inline-flex; align-items: center; gap: 14px; text-decoration: none; }
+.duo-brand__by {
+  padding-left: 14px; border-left: 1px solid var(--rule-strong);
+  font-size: .8125rem; font-weight: 500; color: var(--stone); white-space: nowrap;
+}
+.duo-brand .bpb-logo { display: block; height: 22px; width: auto; }
+
+/* Pantallas táctiles: los dos encendidos, sin expandir */
+@media (hover: none) {
+  .duo.has-on .duo__panel.is-on { flex-grow: 1; }
+}
+
+/* Mobile: un panel arriba del otro; texto a la izquierda, equipo y anillo a la derecha */
+@media (max-width: 820px) {
+  .duo { flex-direction: column; padding-top: calc(var(--header-h) + 2.25rem); }
+  .duo__title { top: calc(var(--header-h) + 4px); }
+  .duo__panel { --ring: min(30svh, 58vw); }
+  .duo__panel + .duo__panel { border-top: 1px solid var(--rule); }
+  .duo__panel + .duo__panel::before { display: none; }
+  .duo.has-on .duo__panel.is-on { flex-grow: 1; }
+  .duo__index { top: 18px; }
+  .duo__ring { left: 70%; top: 33%; }
+  .duo__img { left: 68%; top: 9%; height: 118%; }
+  .duo__panel::after { height: 100%; width: 62%; right: auto; background: linear-gradient(to right, var(--stage) 30%, rgba(10, 11, 10, .7) 70%, transparent); }
+  .duo__info { right: auto; top: 50%; bottom: auto; transform: translateY(-50%); max-width: 52%; }
+  .duo__name { font-size: 1.5rem; white-space: normal; }
+  .duo__name span { display: block; font-size: .8125rem; font-weight: 600; letter-spacing: 0; }
+  .duo__line { font-size: .875rem; max-width: 10.5rem; }
+  /* En mobile no entra en una línea: "una marca de BPB" pasa debajo del wordmark */
+  .duo-brand { display: grid; grid-template-columns: auto auto; justify-content: start; align-items: center; gap: 7px 8px; }
+  .duo-brand .wordmark { grid-column: 1 / -1; }
+  .duo-brand__by { padding-left: 0; border-left: 0; font-size: .6875rem; }
+  .duo-brand .bpb-logo { height: 14px; }
+  .duo-page { display: flex; flex-direction: column; }
+  .duo { flex: 1; min-height: 0; height: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .duo__panel, .duo__img, .duo__index, .duo__index::after, .duo__name, .duo__name b, .duo__line, .duo__cta, .duo__cta svg, .duo__soon { transition-duration: .01s; }
+  .duo__ring svg, .duo__ring .slot { animation: none; }
+  .duo__img, .duo__panel.is-on .duo__img { transform: translateX(-50%); }
+}
