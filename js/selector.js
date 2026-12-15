@@ -128,16 +128,100 @@
     var on = function () { panel.classList.add('is-on'); field.set(true); };
     var off = function () { panel.classList.remove('is-on'); field.set(false); };
 
+    // Sigue encendido mientras el foco esté adentro (por ejemplo, escribiendo el mail en el S2)
+    var hasFocus = function () { return panel.contains(document.activeElement); };
+
     if (canHover) {
       panel.addEventListener('mouseenter', on);
-      panel.addEventListener('mouseleave', off);
+      panel.addEventListener('mouseleave', function () { if (!hasFocus()) off(); });
     } else {
       // En pantallas táctiles los dos quedan encendidos, con menos semillas
       on();
     }
-    panel.addEventListener('focus', on);
-    panel.addEventListener('blur', function () { if (canHover && !panel.matches(':hover')) off(); });
+    panel.addEventListener('focusin', on);
+    panel.addEventListener('focusout', function (e) {
+      if (canHover && !panel.contains(e.relatedTarget) && !panel.matches(':hover')) off();
+    });
   });
+
+  // "Avisame cuando salga" (S2): mail o teléfono, enviado por EmailJS al buzón del formulario de la landing
+  var notify = document.querySelector('.notify');
+  if (notify) {
+    var en = document.documentElement.lang === 'en';
+    var t = en ? {
+      empty: 'Enter your email or phone.',
+      bad: 'That doesn’t look like a valid email or phone.',
+      sending: 'Sending…',
+      ok: 'Done. We’ll let you know when the S2 launches.',
+      error: 'It couldn’t be sent. Please try again in a moment.'
+    } : {
+      empty: 'Escribí tu mail o teléfono.',
+      bad: 'Revisá el dato: no parece un mail ni un teléfono.',
+      sending: 'Enviando…',
+      ok: 'Listo. Te avisamos cuando salga el S2.',
+      error: 'No se pudo enviar. Probá de nuevo en un rato.'
+    };
+    var input = notify.querySelector('input');
+    var btn = notify.querySelector('.notify__send');
+    var openBtn = notify.querySelector('.notify__open');
+    var box = notify.querySelector('.notify__box');
+
+    // El CTA se abre en el campo
+    openBtn.addEventListener('click', function () {
+      openBtn.hidden = true;
+      openBtn.setAttribute('aria-expanded', 'true');
+      box.hidden = false;
+      input.focus();
+    });
+    var status = notify.querySelector('.notify__status');
+    var sending = false;
+
+    if (window.emailjs) window.emailjs.init('frSoeXKfHcCXp1_fr');
+
+    var kind = function (v) {
+      if (/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return 'email';
+      if (/^[0-9+()\s-]+$/.test(v) && v.replace(/\D/g, '').length >= 8) return 'tel';
+      return '';
+    };
+    var say = function (msg, state) {
+      status.textContent = msg;
+      if (state === 'invalid') notify.setAttribute('data-invalid', ''); else notify.removeAttribute('data-invalid');
+      if (state === 'invalid') input.setAttribute('aria-invalid', 'true'); else input.removeAttribute('aria-invalid');
+      if (state === 'ok') notify.setAttribute('data-state', 'ok'); else notify.removeAttribute('data-state');
+    };
+
+    input.addEventListener('input', function () { if (notify.hasAttribute('data-invalid')) say('', ''); });
+
+    notify.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (sending) return;
+      var v = input.value.trim();
+      var k = kind(v);
+      if (!k) { say(v ? t.bad : t.empty, 'invalid'); input.focus(); return; }
+      if (!window.emailjs) { say(t.error, 'invalid'); return; }
+
+      sending = true;
+      btn.disabled = true;
+      say(t.sending, '');
+      // Mismos campos que el template del formulario de contacto, para no tocarlo
+      window.emailjs.send('send_email_simpliseedty', 'template_lu9nxc4', {
+        nombre: 'Lista de espera S2',
+        email: k === 'email' ? v : '',
+        telefono: k === 'tel' ? v : '',
+        mensaje: 'Avisame cuando salga el Simpliseedty S2. Contacto: ' + v + (en ? ' (página en inglés)' : '')
+      }).then(function () {
+        sending = false;
+        btn.disabled = false;
+        input.value = '';
+        box.hidden = true; // queda solo la confirmación
+        say(t.ok, 'ok');
+      }, function () {
+        sending = false;
+        btn.disabled = false;
+        say(t.error, 'invalid');
+      });
+    });
+  }
 
   var timer;
   window.addEventListener('resize', function () {
