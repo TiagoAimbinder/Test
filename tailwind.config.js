@@ -7,6 +7,7 @@ module.exports = {
     extend: {
       /** Breakpoints del sitio: mobile hasta 820px, desktop desde 821px, ancho desde 1101px */
       screens: {
+        tablet: '540px',
         desk: '821px',
         wide: '1101px',
       },

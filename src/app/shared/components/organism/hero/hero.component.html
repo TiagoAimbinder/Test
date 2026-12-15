@@ -20,9 +20,13 @@
 
         <!-- El producto va en el flujo, debajo del titular: nunca lo pisa, y sangra por abajo -->
         <div class="relative z-1 mt-2 flex w-full flex-col items-center desk:mx-auto desk:mt-[4svh] desk:block desk:h-[122svh] desk:w-fit">
-            <!-- En mobile el tubo se funde al negro antes de las anotaciones: el texto nunca queda sobre el render -->
-            <img src="assets/img/s1/s1-hero.webp" width="893" height="2600" fetchpriority="high" [alt]="'S1_PAGE.HERO.IMG_ALT' | translate"
-                class="pointer-events-none mb-[calc(min(92svh,760px)*-.3)] h-[92svh] max-h-[760px] w-auto drop-shadow-hero [mask-image:linear-gradient(#000_42%,transparent_68%)] motion-safe:animate-[s1-settle_.95s_cubic-bezier(.16,1,.3,1)_.1s_both] desk:mb-0 desk:h-full desk:max-h-none desk:[mask-image:none]">
+            <!-- En mobile el tubo se funde al negro antes de las anotaciones: el texto nunca queda sobre el render.
+                 La sombra va en un contenedor: la máscara recorta todo lo que sale de la caja de la imagen,
+                 y con la sombra en la misma imagen se veían sus bordes laterales. En desktop no hay máscara. -->
+            <div class="drop-shadow-hero desk:contents">
+                <img src="assets/img/s1/s1-hero.webp" width="893" height="2600" fetchpriority="high" [alt]="'S1_PAGE.HERO.IMG_ALT' | translate"
+                    class="pointer-events-none mb-[calc(min(92svh,760px)*-.3)] h-[92svh] max-h-[760px] w-auto [mask-image:linear-gradient(#000_42%,transparent_68%)] motion-safe:animate-[s1-settle_.95s_cubic-bezier(.16,1,.3,1)_.1s_both] desk:mb-0 desk:h-full desk:max-h-none desk:drop-shadow-hero desk:[mask-image:none]">
+            </div>
             <ul class="relative z-2 grid w-full grid-cols-2 gap-x-4 gap-y-5 desk:static desk:block desk:w-auto" [attr.aria-label]="'S1_PAGE.HERO.NOTES_ARIA' | translate">
                 @for (note of notes; track note.value) {
                     <li app-feature-note [config]="note"></li>

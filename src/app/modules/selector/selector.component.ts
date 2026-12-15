@@ -9,12 +9,13 @@ import { LangService } from '../../core/services/lang.service';
 import { SeoService } from '../../core/services/seo.service';
 import { ContactService } from '../../core/services/contact.service';
 import { SendStatus, WaitlistContact } from '../../core/models/contact.model';
+import { NavbarComponent } from '../../shared/components/organism/navbar/navbar.component';
 
 /** Pantalla de entrada: elegir entre Simpliseedty S1 y S2 */
 @Component({
   selector: 'app-selector',
   standalone: true,
-  imports: [ScrollToDirective, TranslateModule, PickHeaderComponent, ModelPanelComponent, NotifyFormComponent],
+  imports: [ScrollToDirective, TranslateModule, PickHeaderComponent, ModelPanelComponent, NotifyFormComponent, NavbarComponent],
   templateUrl: './selector.component.html',
   host: { class: 'flex min-h-svh flex-col overflow-x-hidden' }
 })

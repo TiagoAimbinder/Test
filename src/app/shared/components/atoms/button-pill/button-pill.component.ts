@@ -61,7 +61,7 @@ export class ButtonPillComponent {
     const c = this.config;
     const size = c.size === 'large' ? 'size-[42px]' : 'size-8';
     const hide = c.size === 'small' && c.hideIconOnMobile ? 'hidden desk:grid' : 'grid';
-    return `${hide} ${size} flex-none place-items-center rounded-full bg-white text-s1 transition-transform duration-300 ease-out group-hover:translate-x-[3px] group-disabled:translate-x-0 motion-reduce:transition-none`;
+    return `${hide} ${size} flex-none place-items-center rounded-full bg-white text-s1 transition-transform duration-300 ease-out group-hover:translate-x-[2px] group-disabled:translate-x-0 motion-reduce:transition-none`;
   }
 
   get iconClasses(): string {
